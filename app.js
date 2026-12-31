@@ -322,7 +322,7 @@
       rowEl.className = "shelf-row";
 
       const itemsEl = document.createElement("div");
-      itemsEl.className = "shelf-items";
+      itemsEl.className = "shelf-items" + (rowCats.length === 3 ? " shelf-items-3" : "");
 
       for (const cat of rowCats) {
         const catApps = state.catalog.apps.filter((a) => a.category === cat.id);
@@ -413,7 +413,13 @@
       const li = document.createElement("li");
       li.className = "ledger-empty-note";
       li.setAttribute("lang", state.lang);
-      li.textContent = ui.emptyBody;
+      const shortMap = {
+        en: "No entries logged in this counter yet.",
+        bn: "এই খাতায় এখনো কোনো অ্যাপ যুক্ত করা হয়নি।",
+        hi: "इस खाते में अभी कोई ऐप दर्ज नहीं है।",
+        ta: "இந்த குறிப்பேட்டில் இன்னும் செயலிகள் எதுவும் இல்லை.",
+      };
+      li.textContent = shortMap[state.lang] || shortMap.en;
       els.ledgerList.appendChild(li);
       renderEmptySpecPage(cat);
       els.reviewsSlip.hidden = true;
