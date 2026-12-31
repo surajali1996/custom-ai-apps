@@ -1,0 +1,68 @@
+{
+  "siteName": "My Custom AI App",
+  "owner": "Suraj",
+  "tagline": "Custom-built apps, organized by category and ready for direct download via Google Drive or GitHub Releases.",
+  "repoUrl": "https://github.com/surajali1996/custom-ai-apps",
+  "categories": [
+    {
+      "id": "Education",
+      "label": "Education",
+      "subtitle": "Study, quiz & learning apps",
+      "accent": "#2d9d78"
+    },
+    {
+      "id": "AI Tools",
+      "label": "AI Tools",
+      "subtitle": "Assistants & smart utilities",
+      "accent": "#3b8ea5"
+    },
+    {
+      "id": "Trading",
+      "label": "Trading",
+      "subtitle": "Terminals & market tools",
+      "accent": "#c98a2e"
+    },
+    {
+      "id": "Productivity",
+      "label": "Productivity",
+      "subtitle": "Notes, workflows & focus",
+      "accent": "#5f8d68"
+    },
+    {
+      "id": "Utilities",
+      "label": "Utilities",
+      "subtitle": "Daily helpers & tools",
+      "accent": "#6b8299"
+    },
+    {
+      "id": "Entertainment",
+      "label": "Entertainment",
+      "subtitle": "Media & interactive apps",
+      "accent": "#b86b52"
+    }
+  ],
+  "apps": [
+    {
+      "id": "pulseorder-terminal",
+      "name": "PulseOrder Terminal",
+      "version": "1.0.0",
+      "platform": "Android APK",
+      "category": "Trading",
+      "size": "3.1 MB",
+      "updated": "2026-12-31",
+      "summary": "Compact Android order terminal build ready for direct download once linked to your Google Drive or GitHub Release.",
+      "description": "PulseOrder Terminal v1.0.0 packaged as a lightweight 3.1 MB Android APK. Upload the APK to your Google Drive (set sharing to 'Anyone with the link → Viewer') or GitHub Releases, then paste the URL into apps.json using the Add Link tool on this page.",
+      "host": "Google Drive",
+      "downloadUrl": "",
+      "sha256": "9843b3e4fb2fadf561f7f32fc8ab3f632e64cede26f00ca264b3224d46a3dfce",
+      "accent": "#c98a2e",
+      "monogram": "PO",
+      "requirements": "Android 8.0 or later",
+      "changelog": [
+        "Initial v1.0.0 APK package prepared (3.1 MB)",
+        "SHA-256 checksum verified for integrity",
+        "Waiting for public Google Drive or GitHub Release link"
+      ]
+    }
+  ]
+}

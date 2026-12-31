@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Custom AI App — Custom App Downloads</title>
+    <meta
+      name="description"
+      content="Explore and download custom-built AI, Education, Trading, Productivity, and Utility apps via Google Drive or GitHub Releases."
+    />
+    <meta property="og:title" content="My Custom AI App — Custom App Downloads" />
+    <meta
+      property="og:description"
+      content="Modern 3D app hub for Education, AI Tools, Trading, and custom Android APK builds."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("mcai-theme");
+          if (saved === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brand-link">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12 12v9M12 12l8-4.5M12 12 4 7.5"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text" id="site-brand-name">My Custom AI App</span>
+        </a>
+
+        <nav class="header-actions" aria-label="Primary actions">
+          <button
+            type="button"
+            class="btn btn-secondary btn-sm"
+            id="open-tool-btn"
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M12 5v14M5 12h14"
+                stroke="currentColor"
+                stroke-width="2.1"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Add Link</span>
+          </button>
+          <a
+            href="https://github.com/surajali1996/custom-ai-apps"
+            class="btn btn-ghost btn-sm btn-label-hide-sm"
+            id="repo-nav-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <button
+            type="button"
+            class="btn btn-ghost btn-icon btn-sm"
+            id="theme-toggle-btn"
+            aria-label="Toggle color theme"
+            title="Toggle light or dark studio theme"
+          >
+            <svg
+              id="theme-icon-sun"
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg
+              id="theme-icon-moon"
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+              style="display: none"
+            >
+              <path
+                d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.8 6.8 0 0 0 9.8 9.8Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Custom App Hub</p>
+            <h1>Every custom app, in one studio.</h1>
+            <p class="hero-subtitle" id="site-tagline">
+              Custom-built apps, organized by category and ready for direct download via Google Drive or GitHub Releases.
+            </p>
+            <div class="hero-actions">
+              <a href="#categories" class="btn btn-primary btn-lg" id="hero-explore-btn">
+                Browse Categories
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary btn-lg"
+                id="hero-education-btn"
+              >
+                Explore Education
+              </button>
+            </div>
+
+            <div class="stats-row" aria-label="Catalog summary">
+              <div class="stat-item">
+                <span class="stat-value" id="stat-total-apps">0</span>
+                <span class="stat-label">Listed builds</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value" id="stat-total-categories">0</span>
+                <span class="stat-label">Categories</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value" id="stat-ready-apps">0</span>
+                <span class="stat-label">Direct links ready</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-stage" id="hero-stage">
+              <div class="hero-render-wrap">
+                <img
+                  src="assets/hero-3d.jpg"
+                  alt="Floating 3D ceramic and frosted glass app modules"
+                  class="hero-render"
+                  width="1024"
+                  height="1024"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories-section" id="categories" aria-label="App categories">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Browse by Category</h2>
+            <p class="section-note">Select a category like Education to view every uploaded app inside it.</p>
+          </div>
+          <div class="category-deck" id="category-deck" role="group" aria-label="Category filter cards"></div>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalog" aria-label="App downloads">
+        <div class="container">
+          <div class="toolbar">
+            <div class="search-wrap">
+              <label for="search-input" class="sr-only">Search apps</label>
+              <svg
+                class="search-icon"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                <path
+                  d="m20 20-3.5-3.5"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="Search apps, Education, AI Tools, versions..."
+                autocomplete="off"
+              />
+              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            </div>
+
+            <div class="active-filter-bar" id="active-filter-bar">
+              <span>Showing: <strong id="active-category-label">All Apps</strong></span>
+            </div>
+          </div>
+
+          <div class="app-grid" id="app-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="guide-section" aria-label="How publishing works">
+        <div class="container">
+          <div class="guide-grid">
+            <article class="guide-card">
+              <div class="guide-step">01 / UPLOAD</div>
+              <h3>Store APKs on Google Drive</h3>
+              <p>
+                Keep your apps in Google Drive with <strong>Anyone with the link → Viewer</strong>, or use GitHub Releases for zero scan prompts.
+              </p>
+            </article>
+            <article class="guide-card">
+              <div class="guide-step">02 / CATEGORIZE</div>
+              <h3>Assign a category</h3>
+              <p>
+                Open <strong>Add Link</strong> to convert a Drive link into a direct download URL and pick a category such as <code>Education</code> or <code>AI Tools</code>.
+              </p>
+            </article>
+            <article class="guide-card">
+              <div class="guide-step">03 / PUBLISH</div>
+              <h3>Paste into <code>apps.json</code></h3>
+              <p>
+                Commit the generated entry to <code>apps.json</code> in your public repo and visitors will see it instantly under the right category.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span id="footer-copy">© 2026 My Custom AI App</span>
+        <div class="footer-links">
+          <button type="button" class="footer-link" id="footer-tool-btn">
+            Drive Link Converter
+          </button>
+          <a
+            href="https://github.com/surajali1996/custom-ai-apps/edit/main/apps.json"
+            class="footer-link"
+            id="footer-edit-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Edit apps.json
+          </a>
+          <a
+            href="https://github.com/surajali1996/custom-ai-apps"
+            class="footer-link"
+            id="footer-repo-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Source
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- App Details Modal -->
+    <dialog class="modal" id="detail-modal" aria-labelledby="detail-title">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <h2 class="modal-title" id="detail-title">App Details</h2>
+            <p class="modal-subtitle" id="detail-subtitle"></p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-ghost btn-icon btn-sm"
+            data-close-modal="detail-modal"
+            aria-label="Close details"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M18 6 6 18M6 6l12 12"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="detail-body"></div>
+        <div class="modal-footer" id="detail-footer"></div>
+      </div>
+    </dialog>
+
+    <!-- Google Drive Link & JSON Generator Modal -->
+    <dialog class="modal" id="tool-modal" aria-labelledby="tool-title">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <h2 class="modal-title" id="tool-title">Add App &amp; Drive Link Tool</h2>
+            <p class="modal-subtitle">
+              Convert a Google Drive share link into a direct download URL and copy the entry for <code>apps.json</code>.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-ghost btn-icon btn-sm"
+            data-close-modal="tool-modal"
+            aria-label="Close tool"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M18 6 6 18M6 6l12 12"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div class="form-grid">
+            <div class="form-field is-full">
+              <label for="tool-drive-url">Google Drive share link or direct HTTPS URL</label>
+              <input
+                type="url"
+                id="tool-drive-url"
+                class="form-input"
+                placeholder="https://drive.google.com/file/d/FILE_ID/view?usp=sharing"
+              />
+              <span class="form-hint">
+                Set your Drive file permission to <strong>Anyone with the link → Viewer</strong>.
+              </span>
+              <div class="converter-output" id="tool-converted-url" hidden></div>
+            </div>
+
+            <div class="form-field">
+              <label for="tool-name">App name</label>
+              <input type="text" id="tool-name" class="form-input" placeholder="Smart Study Helper" />
+            </div>
+
+            <div class="form-field">
+              <label for="tool-version">Version</label>
+              <input type="text" id="tool-version" class="form-input" placeholder="1.0.0" />
+            </div>
+
+            <div class="form-field">
+              <label for="tool-category">Category</label>
+              <select id="tool-category" class="form-select">
+                <option value="Education">Education</option>
+                <option value="AI Tools">AI Tools</option>
+                <option value="Trading">Trading</option>
+                <option value="Productivity">Productivity</option>
+                <option value="Utilities">Utilities</option>
+                <option value="Entertainment">Entertainment</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="tool-size">File size</label>
+              <input type="text" id="tool-size" class="form-input" placeholder="4.2 MB" />
+            </div>
+
+            <div class="form-field is-full">
+              <label for="tool-summary">Short summary</label>
+              <textarea
+                id="tool-summary"
+                class="form-textarea"
+                placeholder="One-line description shown on the app card."
+              ></textarea>
+            </div>
+
+            <div class="form-field is-full">
+              <label for="tool-sha256">SHA-256 checksum (optional)</label>
+              <input
+                type="text"
+                id="tool-sha256"
+                class="form-input"
+                placeholder="64-character hex checksum"
+              />
+            </div>
+
+            <div class="form-field is-full">
+              <label>Generated <code>apps.json</code> entry</label>
+              <pre class="code-block" id="tool-json-output"></pre>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/surajali1996/custom-ai-apps/edit/main/apps.json"
+            class="btn btn-secondary btn-sm"
+            id="tool-edit-github-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open apps.json on GitHub
+          </a>
+          <button type="button" class="btn btn-primary btn-sm" id="tool-copy-json-btn">
+            Copy JSON Entry
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
