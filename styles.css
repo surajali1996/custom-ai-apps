@@ -1509,6 +1509,17 @@ main {
   }
 }
 
+@media (max-width: 460px) {
+  #open-tool-btn span {
+    display: none;
+  }
+
+  #open-tool-btn {
+    width: 34px;
+    padding: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
