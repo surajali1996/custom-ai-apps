@@ -12,6 +12,9 @@
     en: {
       heading: "How to install (Android APK)",
       notesHeading: "Release notes",
+      reviewsHeading: "Reviews & Comments",
+      reviewsHint: "React or share how useful this app is before others download it.",
+      discussionsLabel: "Open on GitHub Discussions",
       steps: [
         "Tap Download to save the APK file to your phone.",
         "Open the file from your Downloads folder.",
@@ -21,6 +24,9 @@
     bn: {
       heading: "কীভাবে ইনস্টল করবেন (Android APK)",
       notesHeading: "রিলিজ নোটস",
+      reviewsHeading: "রিভিউ ও কমেন্ট",
+      reviewsHint: "অ্যাপটি কতটা কাজের তা রিঅ্যাকশন ও কমেন্টে জানান, যাতে ডাউনলোডের আগে অন্যরা জানতে পারে।",
+      discussionsLabel: "GitHub Discussions-এ খুলুন",
       steps: [
         "APK ফাইলটি ফোনে সেভ করতে Download বাটনে ট্যাপ করুন।",
         "আপনার Downloads ফোল্ডার থেকে ফাইলটি খুলুন।",
@@ -30,6 +36,9 @@
     hi: {
       heading: "इंस्टॉल कैसे करें (Android APK)",
       notesHeading: "रिलीज़ नोट्स",
+      reviewsHeading: "समीक्षाएँ और टिप्पणियाँ",
+      reviewsHint: "रिएक्शन दें या कमेंट में बताएं यह ऐप कितना उपयोगी है ताकि डाउनलोड से पहले लोग जान सकें।",
+      discussionsLabel: "GitHub Discussions पर खोलें",
       steps: [
         "APK फ़ाइल को अपने फ़ोन में सेव करने के लिए Download पर टैप करें।",
         "अपने Downloads फ़ोल्डर से फ़ाइल खोलें।",
@@ -39,6 +48,9 @@
     ta: {
       heading: "நிறுவுவது எப்படி (Android APK)",
       notesHeading: "வெளியீட்டு குறிப்புகள்",
+      reviewsHeading: "மதிப்புரைகள் & கருத்துகள்",
+      reviewsHint: "மற்றவர்கள் பதிவிறக்குவதற்கு முன்பு இந்த செயலி எவ்வளவு பயனுள்ளது என்பதைப் பகிரவும்.",
+      discussionsLabel: "GitHub Discussions இல் திறக்கவும்",
       steps: [
         "APK கோப்பை உங்கள் போனில் சேமிக்க Download என்பதைத் தட்டவும்.",
         "உங்கள் Downloads கோப்புறையிலிருந்து கோப்பைத் திறக்கவும்.",
@@ -279,6 +291,57 @@
       } catch {}
     }
     syncThemeIcons();
+    syncGiscusTheme();
+  }
+
+  function getGiscusConfig() {
+    const cfg = state.catalog.giscus || {};
+    return {
+      repo: cfg.repo || "surajali1996/custom-ai-apps",
+      repoId: cfg.repoId || "R_kgDOWo55nQ",
+      category: cfg.category || "General",
+      categoryId: cfg.categoryId || "DIC_kwDOWo55nc4DO1Yw",
+    };
+  }
+
+  function getGiscusTheme() {
+    return document.documentElement.getAttribute("data-theme") === "light"
+      ? "light"
+      : "dark_dimmed";
+  }
+
+  function syncGiscusTheme() {
+    const frame = document.querySelector("iframe.giscus-frame");
+    if (!frame || !frame.contentWindow) return;
+    frame.contentWindow.postMessage(
+      { giscus: { setConfig: { theme: getGiscusTheme() } } },
+      "https://giscus.app"
+    );
+  }
+
+  function mountGiscus(container, term, lang) {
+    if (!container) return;
+    container.innerHTML = "";
+    const cfg = getGiscusConfig();
+    const giscusLang = ["en", "hi", "ta"].includes(lang) ? lang : "en";
+
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.crossOrigin = "anonymous";
+    script.setAttribute("data-repo", cfg.repo);
+    script.setAttribute("data-repo-id", cfg.repoId);
+    script.setAttribute("data-category", cfg.category);
+    script.setAttribute("data-category-id", cfg.categoryId);
+    script.setAttribute("data-mapping", "specific");
+    script.setAttribute("data-term", term);
+    script.setAttribute("data-strict", "0");
+    script.setAttribute("data-reactions-enabled", "1");
+    script.setAttribute("data-emit-metadata", "0");
+    script.setAttribute("data-input-position", "top");
+    script.setAttribute("data-theme", getGiscusTheme());
+    script.setAttribute("data-lang", giscusLang);
+    container.appendChild(script);
   }
 
   function createSvgIcon(pathD, size = 16) {
@@ -564,8 +627,19 @@
     detailBtn.type = "button";
     detailBtn.className = "btn btn-secondary btn-sm";
     detailBtn.textContent = "Details";
-    detailBtn.addEventListener("click", () => openDetailModal(app));
+    detailBtn.addEventListener("click", () => openDetailModal(app, false));
     actions.appendChild(detailBtn);
+
+    const reviewBtn = document.createElement("button");
+    reviewBtn.type = "button";
+    reviewBtn.className = "btn btn-secondary btn-icon btn-sm";
+    reviewBtn.setAttribute("aria-label", `Reviews for ${app.name || "app"}`);
+    reviewBtn.title = "Reviews & Comments";
+    reviewBtn.appendChild(
+      createSvgIcon("M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 20l1.1-5.4A8.4 8.4 0 1 1 21 11.5Z", 15)
+    );
+    reviewBtn.addEventListener("click", () => openDetailModal(app, true));
+    actions.appendChild(reviewBtn);
 
     card.append(head, summary, meta, actions);
     attachCardTilt(card);
@@ -810,6 +884,40 @@
     installSec.append(ih4, iol);
     els.detailBody.appendChild(installSec);
 
+    // Per-app Giscus reviews & comments thread
+    const commentsBox = document.createElement("div");
+    commentsBox.className = "comments-box";
+    commentsBox.id = "detail-comments-box";
+
+    const commentsHead = document.createElement("div");
+    commentsHead.className = "comments-head";
+    const cTitleWrap = document.createElement("div");
+    const ch4 = document.createElement("h4");
+    ch4.textContent = strings.reviewsHeading;
+    const cHint = document.createElement("p");
+    cHint.className = "comments-hint";
+    cHint.setAttribute("lang", lang);
+    cHint.textContent = strings.reviewsHint;
+    cTitleWrap.append(ch4, cHint);
+
+    const discLink = document.createElement("a");
+    discLink.className = "comments-fallback-link";
+    discLink.target = "_blank";
+    discLink.rel = "noopener noreferrer";
+    discLink.href =
+      (safeHttpsUrl(state.catalog.repoUrl) || "https://github.com/surajali1996/custom-ai-apps").replace(/\/$/, "") +
+      "/discussions";
+    discLink.textContent = strings.discussionsLabel;
+    commentsHead.append(cTitleWrap, discLink);
+
+    const giscusMount = document.createElement("div");
+    giscusMount.className = "giscus-mount";
+    giscusMount.id = "detail-giscus-mount";
+    commentsBox.append(commentsHead, giscusMount);
+    els.detailBody.appendChild(commentsBox);
+
+    mountGiscus(giscusMount, "app:" + (app.id || "custom-app"), lang);
+
     els.detailFooter.innerHTML = "";
     const closeBtn = document.createElement("button");
     closeBtn.type = "button";
@@ -842,9 +950,56 @@
     }
   }
 
-  function openDetailModal(app) {
+  function openDetailModal(app, scrollToComments = false) {
     state.currentDetailApp = app;
     renderDetailModalContent(app);
+    els.detailModal.showModal();
+    if (scrollToComments) {
+      setTimeout(() => {
+        const box = document.getElementById("detail-comments-box");
+        if (box) box.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 90);
+    }
+  }
+
+  function openGeneralReviewsModal() {
+    state.currentDetailApp = null;
+    const lang = state.descLang;
+    const strings = INSTALL_STEPS_I18N[lang] || INSTALL_STEPS_I18N.en;
+
+    els.detailTitle.textContent = strings.reviewsHeading;
+    els.detailSubtitle.textContent = "My Custom AI App · Site Feedback & App Requests";
+    els.detailBody.innerHTML = "";
+
+    const desc = document.createElement("p");
+    desc.className = "detail-description";
+    desc.setAttribute("lang", lang);
+    desc.textContent = strings.reviewsHint;
+    els.detailBody.appendChild(desc);
+
+    const giscusMount = document.createElement("div");
+    giscusMount.className = "giscus-mount";
+    giscusMount.id = "general-giscus-mount";
+    els.detailBody.appendChild(giscusMount);
+    mountGiscus(giscusMount, "site:general-feedback", lang);
+
+    els.detailFooter.innerHTML = "";
+    const discLink = document.createElement("a");
+    discLink.className = "btn btn-secondary btn-sm";
+    discLink.target = "_blank";
+    discLink.rel = "noopener noreferrer";
+    discLink.href =
+      (safeHttpsUrl(state.catalog.repoUrl) || "https://github.com/surajali1996/custom-ai-apps").replace(/\/$/, "") +
+      "/discussions";
+    discLink.textContent = strings.discussionsLabel;
+
+    const closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.className = "btn btn-primary btn-sm";
+    closeBtn.textContent = "Close";
+    closeBtn.addEventListener("click", () => els.detailModal.close());
+    els.detailFooter.append(discLink, closeBtn);
+
     els.detailModal.showModal();
   }
 
@@ -987,6 +1142,15 @@
       });
     });
 
+    const generalReviewsBtn = document.getElementById("open-general-reviews-btn");
+    if (generalReviewsBtn) {
+      generalReviewsBtn.addEventListener("click", openGeneralReviewsModal);
+    }
+
+    els.detailModal.addEventListener("close", () => {
+      els.detailBody.innerHTML = "";
+    });
+
     for (const modal of [els.detailModal, els.toolModal]) {
       modal.addEventListener("click", (e) => {
         if (e.target === modal) modal.close();
@@ -1038,11 +1202,14 @@
 
     const repoUrl = safeHttpsUrl(state.catalog.repoUrl);
     if (repoUrl) {
-      els.repoNavLink.href = repoUrl;
-      els.footerRepoLink.href = repoUrl;
-      const editUrl = repoUrl.replace(/\/$/, "") + "/edit/main/apps.json";
+      const cleanRepo = repoUrl.replace(/\/$/, "");
+      els.repoNavLink.href = cleanRepo;
+      els.footerRepoLink.href = cleanRepo;
+      const editUrl = cleanRepo + "/edit/main/apps.json";
       els.footerEditLink.href = editUrl;
       els.toolEditLink.href = editUrl;
+      const discLink = document.getElementById("discussions-link");
+      if (discLink) discLink.href = cleanRepo + "/discussions";
     }
 
     populateCategorySelect();

@@ -3,6 +3,12 @@
   "owner": "Suraj",
   "tagline": "Custom-built apps, organized by category and ready for direct download via Google Drive or GitHub Releases.",
   "repoUrl": "https://github.com/surajali1996/custom-ai-apps",
+  "giscus": {
+    "repo": "surajali1996/custom-ai-apps",
+    "repoId": "R_kgDOWo55nQ",
+    "category": "General",
+    "categoryId": "DIC_kwDOWo55nc4DO1Yw"
+  },
   "categories": [
     {
       "id": "Social Media",
