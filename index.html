@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <script>
@@ -57,6 +57,13 @@
         </a>
 
         <nav class="header-actions" aria-label="Primary actions">
+          <label for="global-lang-select" class="sr-only">Description language</label>
+          <select id="global-lang-select" class="lang-header-select" title="App description language">
+            <option value="en">EN</option>
+            <option value="bn">বাংলা</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ta">தமிழ்</option>
+          </select>
           <button
             type="button"
             class="btn btn-secondary btn-sm"
@@ -373,12 +380,13 @@
             <div class="form-field">
               <label for="tool-category">Category</label>
               <select id="tool-category" class="form-select">
+                <option value="Social Media">Social Media</option>
                 <option value="Education">Education</option>
+                <option value="Games">Games</option>
                 <option value="AI Tools">AI Tools</option>
                 <option value="Trading">Trading</option>
                 <option value="Productivity">Productivity</option>
                 <option value="Utilities">Utilities</option>
-                <option value="Entertainment">Entertainment</option>
               </select>
             </div>
 
@@ -388,11 +396,38 @@
             </div>
 
             <div class="form-field is-full">
-              <label for="tool-summary">Short summary</label>
+              <label for="tool-summary">Description (English)</label>
               <textarea
                 id="tool-summary"
                 class="form-textarea"
-                placeholder="One-line description shown on the app card."
+                placeholder="Explain what this app does and its main features."
+              ></textarea>
+            </div>
+
+            <div class="form-field">
+              <label for="tool-desc-bn">বাংলা বিবরণ (optional)</label>
+              <textarea
+                id="tool-desc-bn"
+                class="form-textarea"
+                placeholder="অ্যাপটি কী কাজ করে বাংলায় লিখুন..."
+              ></textarea>
+            </div>
+
+            <div class="form-field">
+              <label for="tool-desc-hi">हिन्दी विवरण (optional)</label>
+              <textarea
+                id="tool-desc-hi"
+                class="form-textarea"
+                placeholder="ऐप क्या काम करता है हिंदी में लिखें..."
+              ></textarea>
+            </div>
+
+            <div class="form-field is-full">
+              <label for="tool-desc-ta">தமிழ் விளக்கம் (optional)</label>
+              <textarea
+                id="tool-desc-ta"
+                class="form-textarea"
+                placeholder="இந்த செயலி என்ன செய்கிறது என்பதைத் தமிழில் எழுதவும்..."
               ></textarea>
             </div>
 

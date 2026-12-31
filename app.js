@@ -1,24 +1,84 @@
 (function () {
   "use strict";
 
+  const LANGUAGES = [
+    { code: "en", label: "English", short: "EN", heading: "Description" },
+    { code: "bn", label: "বাংলা", short: "বাংলা", heading: "বিবরণ" },
+    { code: "hi", label: "हिन्दी", short: "हिन्दी", heading: "विवरण" },
+    { code: "ta", label: "தமிழ்", short: "தமிழ்", heading: "விளக்கம்" },
+  ];
+
+  const INSTALL_STEPS_I18N = {
+    en: {
+      heading: "How to install (Android APK)",
+      notesHeading: "Release notes",
+      steps: [
+        "Tap Download to save the APK file to your phone.",
+        "Open the file from your Downloads folder.",
+        "Allow your browser or file manager to install unknown apps if prompted, then tap Install.",
+      ],
+    },
+    bn: {
+      heading: "কীভাবে ইনস্টল করবেন (Android APK)",
+      notesHeading: "রিলিজ নোটস",
+      steps: [
+        "APK ফাইলটি ফোনে সেভ করতে Download বাটনে ট্যাপ করুন।",
+        "আপনার Downloads ফোল্ডার থেকে ফাইলটি খুলুন।",
+        "প্রয়োজনে ব্রাউজার বা ফাইল ম্যানেজারে Unknown apps ইনস্টলের অনুমতি দিয়ে Install করুন।",
+      ],
+    },
+    hi: {
+      heading: "इंस्टॉल कैसे करें (Android APK)",
+      notesHeading: "रिलीज़ नोट्स",
+      steps: [
+        "APK फ़ाइल को अपने फ़ोन में सेव करने के लिए Download पर टैप करें।",
+        "अपने Downloads फ़ोल्डर से फ़ाइल खोलें।",
+        "पूछे जाने पर ब्राउज़र या फ़ाइल मैनेजर को अनजान ऐप्स इंस्टॉल करने की अनुमति दें, फिर Install दबाएं।",
+      ],
+    },
+    ta: {
+      heading: "நிறுவுவது எப்படி (Android APK)",
+      notesHeading: "வெளியீட்டு குறிப்புகள்",
+      steps: [
+        "APK கோப்பை உங்கள் போனில் சேமிக்க Download என்பதைத் தட்டவும்.",
+        "உங்கள் Downloads கோப்புறையிலிருந்து கோப்பைத் திறக்கவும்.",
+        "கேட்கப்பட்டால் unknown apps நிறுவ அனுமதி அளித்து Install என்பதைத் தட்டவும்.",
+      ],
+    },
+  };
+
   const DEFAULT_CATEGORIES = [
+    { id: "Social Media", label: "Social Media", subtitle: "Community, chat & social apps", accent: "#2b9e8f" },
     { id: "Education", label: "Education", subtitle: "Study, quiz & learning apps", accent: "#2d9d78" },
+    { id: "Games", label: "Games", subtitle: "Custom mobile & web games", accent: "#c26d4f" },
     { id: "AI Tools", label: "AI Tools", subtitle: "Assistants & smart utilities", accent: "#3b8ea5" },
     { id: "Trading", label: "Trading", subtitle: "Terminals & market tools", accent: "#c98a2e" },
     { id: "Productivity", label: "Productivity", subtitle: "Notes, workflows & focus", accent: "#5f8d68" },
     { id: "Utilities", label: "Utilities", subtitle: "Daily helpers & tools", accent: "#6b8299" },
-    { id: "Entertainment", label: "Entertainment", subtitle: "Media & interactive apps", accent: "#b86b52" },
   ];
 
   const CATEGORY_ICONS = {
     All: "M4 4h6v6H4V4Zm10 0h6v6h-6V4ZM4 14h6v6H4v-6Zm10 0h6v6h-6v-6Z",
+    "Social Media": "M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 20l1.1-5.4A8.4 8.4 0 1 1 21 11.5Z",
     Education: "M12 3 2 8l10 5 10-5-10-5Zm-6 7.5V16c0 1.8 2.7 3.5 6 3.5s6-1.7 6-3.5v-5.5",
+    Games: "M6 12h4m-2-2v4m7-2h.01M18 10h.01M7 6h10a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4c-1.5 0-2.5-.8-3.4-1.7a2.2 2.2 0 0 0-3.2 0C9.5 17.2 8.5 18 7 18a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4Z",
     "AI Tools": "M12 3v3m0 12v3M3 12h3m12 0h3M6.3 6.3l2.1 2.1m7.2 7.2 2.1 2.1m0-11.4-2.1 2.1m-7.2 7.2-2.1 2.1",
     Trading: "M4 17l5-5 4 4 7-8m0 0h-5m5 0v5",
     Productivity: "M9 11l3 3 8-8M4 12a8 8 0 0 0 13.7 5.7",
     Utilities: "M14.7 6.3a4 4 0 0 0-5.4 5.4l-5.6 5.6 2.8 2.8 5.6-5.6a4 4 0 0 0 5.4-5.4l-2.3 2.3-2.8-2.8 2.3-2.3Z",
-    Entertainment: "M8 5v14l11-7L8 5Z",
   };
+
+  function detectInitialLang() {
+    try {
+      const saved = localStorage.getItem("mcai-lang");
+      if (saved && LANGUAGES.some((l) => l.code === saved)) return saved;
+    } catch {}
+    const browserLang = (navigator.language || "en").toLowerCase();
+    if (browserLang.startsWith("bn")) return "bn";
+    if (browserLang.startsWith("hi")) return "hi";
+    if (browserLang.startsWith("ta")) return "ta";
+    return "en";
+  }
 
   const state = {
     catalog: {
@@ -30,6 +90,8 @@
     },
     query: "",
     activeCategory: "All",
+    descLang: detectInitialLang(),
+    currentDetailApp: null,
     toastTimer: null,
   };
 
@@ -50,6 +112,7 @@
     activeCategoryLabel: document.getElementById("active-category-label"),
     searchInput: document.getElementById("search-input"),
     appGrid: document.getElementById("app-grid"),
+    globalLangSelect: document.getElementById("global-lang-select"),
     themeToggle: document.getElementById("theme-toggle-btn"),
     iconMoon: document.getElementById("theme-icon-moon"),
     iconSun: document.getElementById("theme-icon-sun"),
@@ -68,6 +131,9 @@
     toolCategory: document.getElementById("tool-category"),
     toolSize: document.getElementById("tool-size"),
     toolSummary: document.getElementById("tool-summary"),
+    toolDescBn: document.getElementById("tool-desc-bn"),
+    toolDescHi: document.getElementById("tool-desc-hi"),
+    toolDescTa: document.getElementById("tool-desc-ta"),
     toolSha256: document.getElementById("tool-sha256"),
     toolJsonOutput: document.getElementById("tool-json-output"),
     toolCopyBtn: document.getElementById("tool-copy-json-btn"),
@@ -91,6 +157,35 @@
 
   function safeColor(raw, fallback = "#38b593") {
     return typeof raw === "string" && /^#[0-9a-f]{3,8}$/i.test(raw) ? raw : fallback;
+  }
+
+  function setDescLang(lang) {
+    if (!LANGUAGES.some((l) => l.code === lang)) return;
+    state.descLang = lang;
+    els.globalLangSelect.value = lang;
+    try {
+      localStorage.setItem("mcai-lang", lang);
+    } catch {}
+    renderGrid();
+    if (els.detailModal.open && state.currentDetailApp) {
+      renderDetailModalContent(state.currentDetailApp);
+    }
+  }
+
+  function getLocalizedField(app, baseKey, i18nKey, lang) {
+    const map = app[i18nKey];
+    if (map && typeof map === "object" && typeof map[lang] === "string" && map[lang].trim()) {
+      return { text: map[lang], translated: true };
+    }
+    return { text: app[baseKey] || "", translated: lang === "en" };
+  }
+
+  function getLocalizedChangelog(app, lang) {
+    const map = app.changelog_i18n;
+    if (map && typeof map === "object" && Array.isArray(map[lang]) && map[lang].length > 0) {
+      return map[lang];
+    }
+    return Array.isArray(app.changelog) ? app.changelog : [];
   }
 
   function convertDriveLink(raw) {
@@ -333,6 +428,7 @@
         app.platform,
         app.summary,
         app.host,
+        ...(app.summary_i18n ? Object.values(app.summary_i18n) : []),
       ]
         .filter(Boolean)
         .join(" ")
@@ -415,9 +511,10 @@
 
     head.append(identity, status);
 
+    const locSummary = getLocalizedField(app, "summary", "summary_i18n", state.descLang);
     const summary = document.createElement("p");
     summary.className = "app-summary";
-    summary.textContent = app.summary || "";
+    summary.textContent = locSummary.text;
 
     const meta = document.createElement("div");
     meta.className = "app-meta";
@@ -425,6 +522,16 @@
       const span = document.createElement("span");
       span.textContent = item;
       meta.appendChild(span);
+    }
+
+    if (app.description_i18n || app.summary_i18n) {
+      const langTag = document.createElement("span");
+      langTag.className = "lang-badges";
+      const pill = document.createElement("span");
+      pill.className = "lang-mini-pill";
+      pill.textContent = "EN / বাংলা / हि / த";
+      langTag.appendChild(pill);
+      meta.appendChild(langTag);
     }
 
     const actions = document.createElement("div");
@@ -482,12 +589,12 @@
         : "Add a new custom app";
     const desc = document.createElement("p");
     desc.textContent =
-      "Paste a Google Drive share link or GitHub Release URL to generate the ready-to-paste apps.json entry.";
+      "Paste a Google Drive link or GitHub Release URL with English, Bengali, Hindi, or Tamil descriptions.";
     top.append(iconWrap, heading, desc);
 
     btn.appendChild(top);
     btn.addEventListener("click", () =>
-      openToolModal(null, preselectedCat && preselectedCat !== "All" ? preselectedCat : "Education")
+      openToolModal(null, preselectedCat && preselectedCat !== "All" ? preselectedCat : "Social Media")
     );
     return btn;
   }
@@ -514,7 +621,7 @@
         p.textContent = `Nothing matched "${state.query.trim()}" in ${state.activeCategory === "All" ? "all categories" : state.activeCategory}.`;
       } else {
         h3.textContent = `No ${state.activeCategory} apps uploaded yet`;
-        p.textContent = `Upload your ${state.activeCategory} APK to Google Drive, then use the Add Link tool to generate its entry in apps.json.`;
+        p.textContent = `Upload your ${state.activeCategory} APK to Google Drive, then use Add Link to generate its entry in apps.json.`;
       }
 
       const actions = document.createElement("div");
@@ -556,8 +663,11 @@
     }
   }
 
-  function openDetailModal(app) {
+  function renderDetailModalContent(app) {
+    const lang = state.descLang;
     const downloadHref = safeHttpsUrl(app.downloadUrl);
+    const strings = INSTALL_STEPS_I18N[lang] || INSTALL_STEPS_I18N.en;
+
     els.detailTitle.textContent = app.name || "App Details";
     els.detailSubtitle.textContent = [
       "Version " + (app.version || "1.0.0"),
@@ -567,10 +677,65 @@
 
     els.detailBody.innerHTML = "";
 
+    // Language switcher bar specifically for this app's description
+    const langBar = document.createElement("div");
+    langBar.className = "desc-lang-bar";
+
+    const langLabel = document.createElement("span");
+    langLabel.className = "desc-lang-label";
+    langLabel.append(
+      createSvgIcon("M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-9.5 10h19M12 2c2.5 2.7 4 6.2 4 10s-1.5 7.3-4 10c-2.5-2.7-4-6.2-4-10s1.5-7.3 4-10Z", 14),
+      document.createTextNode("Read in")
+    );
+
+    const pills = document.createElement("div");
+    pills.className = "lang-pills";
+    pills.setAttribute("role", "group");
+    pills.setAttribute("aria-label", "Choose description language");
+
+    for (const item of LANGUAGES) {
+      const pbtn = document.createElement("button");
+      pbtn.type = "button";
+      pbtn.className = "lang-pill" + (lang === item.code ? " is-active" : "");
+      pbtn.id = "detail-lang-" + item.code;
+      pbtn.textContent = item.label;
+      pbtn.setAttribute("aria-pressed", String(lang === item.code));
+      pbtn.addEventListener("click", () => setDescLang(item.code));
+      pills.appendChild(pbtn);
+    }
+
+    langBar.append(langLabel, pills);
+    els.detailBody.appendChild(langBar);
+
+    const locDesc = getLocalizedField(app, "description", "description_i18n", lang);
+    const descText = locDesc.text || getLocalizedField(app, "summary", "summary_i18n", lang).text;
+
     const desc = document.createElement("p");
     desc.className = "detail-description";
-    desc.textContent = app.description || app.summary || "";
+    desc.id = "detail-description-text";
+    desc.setAttribute("lang", lang);
+    desc.textContent = descText;
     els.detailBody.appendChild(desc);
+
+    if (!locDesc.translated && descText) {
+      const trRow = document.createElement("div");
+      trRow.className = "lang-translate-row";
+      const note = document.createElement("span");
+      note.textContent = "Showing original text (no built-in translation yet).";
+      const trLink = document.createElement("a");
+      trLink.className = "lang-translate-link";
+      trLink.target = "_blank";
+      trLink.rel = "noopener noreferrer";
+      trLink.href =
+        "https://translate.google.com/?sl=auto&tl=" +
+        encodeURIComponent(lang) +
+        "&text=" +
+        encodeURIComponent(descText) +
+        "&op=translate";
+      trLink.textContent = "Open in Google Translate";
+      trRow.append(note, trLink);
+      els.detailBody.appendChild(trRow);
+    }
 
     const grid = document.createElement("div");
     grid.className = "detail-grid";
@@ -612,14 +777,16 @@
       els.detailBody.appendChild(sec);
     }
 
-    if (Array.isArray(app.changelog) && app.changelog.length > 0) {
+    const notes = getLocalizedChangelog(app, lang);
+    if (notes.length > 0) {
       const sec = document.createElement("div");
       sec.className = "detail-section";
       const h4 = document.createElement("h4");
-      h4.textContent = "Release notes";
+      h4.textContent = strings.notesHeading;
       const ul = document.createElement("ul");
       ul.className = "clean-list";
-      for (const note of app.changelog) {
+      ul.setAttribute("lang", lang);
+      for (const note of notes) {
         const li = document.createElement("li");
         li.textContent = note;
         ul.appendChild(li);
@@ -631,14 +798,11 @@
     const installSec = document.createElement("div");
     installSec.className = "detail-section";
     const ih4 = document.createElement("h4");
-    ih4.textContent = "How to install (Android APK)";
+    ih4.textContent = strings.heading;
     const iol = document.createElement("ol");
     iol.className = "clean-list";
-    for (const step of [
-      "Tap Download to save the APK file to your phone.",
-      "Open the file from your Downloads folder.",
-      "Allow your browser or file manager to install unknown apps if prompted, then tap Install.",
-    ]) {
+    iol.setAttribute("lang", lang);
+    for (const step of strings.steps) {
       const li = document.createElement("li");
       li.textContent = step;
       iol.appendChild(li);
@@ -676,7 +840,11 @@
       });
       els.detailFooter.appendChild(linkBtn);
     }
+  }
 
+  function openDetailModal(app) {
+    state.currentDetailApp = app;
+    renderDetailModalContent(app);
     els.detailModal.showModal();
   }
 
@@ -696,12 +864,24 @@
     }
 
     const name = els.toolName.value.trim() || "New Custom App";
-    const category = els.toolCategory.value || "Education";
+    const category = els.toolCategory.value || "Social Media";
     const id = name
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "");
     const today = new Date().toISOString().slice(0, 10);
+
+    const enDesc =
+      els.toolSummary.value.trim() ||
+      `Custom ${category} build hosted on ${result.host}.`;
+    const bnDesc = els.toolDescBn.value.trim();
+    const hiDesc = els.toolDescHi.value.trim();
+    const taDesc = els.toolDescTa.value.trim();
+
+    const descMap = { en: enDesc };
+    if (bnDesc) descMap.bn = bnDesc;
+    if (hiDesc) descMap.hi = hiDesc;
+    if (taDesc) descMap.ta = taDesc;
 
     const entry = {
       id: id || "new-app",
@@ -711,12 +891,10 @@
       category,
       size: els.toolSize.value.trim() || "0 MB",
       updated: today,
-      summary:
-        els.toolSummary.value.trim() ||
-        `Custom ${category} build hosted on ${result.host}.`,
-      description:
-        els.toolSummary.value.trim() ||
-        `Custom ${category} build hosted on ${result.host}.`,
+      summary: enDesc,
+      summary_i18n: descMap,
+      description: enDesc,
+      description_i18n: descMap,
       host: result.host,
       downloadUrl: result.url,
       sha256: els.toolSha256.value.trim(),
@@ -729,14 +907,17 @@
     els.toolJsonOutput.textContent = JSON.stringify(entry, null, 2);
   }
 
-  function openToolModal(prefill, defaultCategory = "Education") {
+  function openToolModal(prefill, defaultCategory = "Social Media") {
     if (prefill) {
       els.toolDriveUrl.value = prefill.downloadUrl || "";
       els.toolName.value = prefill.name || "";
       els.toolVersion.value = prefill.version || "1.0.0";
       els.toolCategory.value = prefill.category || defaultCategory;
       els.toolSize.value = prefill.size || "";
-      els.toolSummary.value = prefill.summary || "";
+      els.toolSummary.value = prefill.description || prefill.summary || "";
+      els.toolDescBn.value = prefill.description_i18n?.bn || prefill.summary_i18n?.bn || "";
+      els.toolDescHi.value = prefill.description_i18n?.hi || prefill.summary_i18n?.hi || "";
+      els.toolDescTa.value = prefill.description_i18n?.ta || prefill.summary_i18n?.ta || "";
       els.toolSha256.value = prefill.sha256 || "";
     } else {
       els.toolDriveUrl.value = "";
@@ -745,6 +926,9 @@
       els.toolCategory.value = defaultCategory;
       els.toolSize.value = "";
       els.toolSummary.value = "";
+      els.toolDescBn.value = "";
+      els.toolDescHi.value = "";
+      els.toolDescTa.value = "";
       els.toolSha256.value = "";
     }
     updateToolOutput();
@@ -754,6 +938,11 @@
 
   function bindEvents() {
     els.themeToggle.addEventListener("click", toggleTheme);
+
+    els.globalLangSelect.value = state.descLang;
+    els.globalLangSelect.addEventListener("change", (e) => {
+      setDescLang(e.target.value);
+    });
 
     els.heroEducationBtn.addEventListener("click", () => {
       selectCategory("Education", true);
@@ -765,10 +954,10 @@
     });
 
     els.openToolBtn.addEventListener("click", () =>
-      openToolModal(null, state.activeCategory === "All" ? "Education" : state.activeCategory)
+      openToolModal(null, state.activeCategory === "All" ? "Social Media" : state.activeCategory)
     );
     els.footerToolBtn.addEventListener("click", () =>
-      openToolModal(null, state.activeCategory === "All" ? "Education" : state.activeCategory)
+      openToolModal(null, state.activeCategory === "All" ? "Social Media" : state.activeCategory)
     );
 
     for (const input of [
@@ -778,6 +967,9 @@
       els.toolCategory,
       els.toolSize,
       els.toolSummary,
+      els.toolDescBn,
+      els.toolDescHi,
+      els.toolDescTa,
       els.toolSha256,
     ]) {
       input.addEventListener("input", updateToolOutput);

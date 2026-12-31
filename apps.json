@@ -5,10 +5,22 @@
   "repoUrl": "https://github.com/surajali1996/custom-ai-apps",
   "categories": [
     {
+      "id": "Social Media",
+      "label": "Social Media",
+      "subtitle": "Community, chat & social apps",
+      "accent": "#2b9e8f"
+    },
+    {
       "id": "Education",
       "label": "Education",
       "subtitle": "Study, quiz & learning apps",
       "accent": "#2d9d78"
+    },
+    {
+      "id": "Games",
+      "label": "Games",
+      "subtitle": "Custom mobile & web games",
+      "accent": "#c26d4f"
     },
     {
       "id": "AI Tools",
@@ -33,15 +45,65 @@
       "label": "Utilities",
       "subtitle": "Daily helpers & tools",
       "accent": "#6b8299"
-    },
-    {
-      "id": "Entertainment",
-      "label": "Entertainment",
-      "subtitle": "Media & interactive apps",
-      "accent": "#b86b52"
     }
   ],
   "apps": [
+    {
+      "id": "my-social-media",
+      "name": "My Social Media",
+      "version": "1.0.0",
+      "platform": "Android APK",
+      "category": "Social Media",
+      "size": "Upload pending",
+      "updated": "2026-12-31",
+      "summary": "Custom social media app slot created under Social Media. Attach the APK link and feature details to activate download.",
+      "summary_i18n": {
+        "en": "Custom social media app listed under Social Media. Upload the APK link to enable direct downloads.",
+        "bn": "সোশ্যাল মিডিয়া ক্যাটাগরিতে যুক্ত করা কাস্টম অ্যাপ। ডাউনলোড চালু করতে APK লিংক যুক্ত করুন।",
+        "hi": "सोशल मीडिया कैटेगरी में जोड़ा गया कस्टम ऐप। डायरेक्ट डाउनलोड चालू करने के लिए APK लिंक जोड़ें।",
+        "ta": "சோஷியல் மீடியா பிரிவில் சேர்க்கப்பட்ட தனிப்பயன் செயலி. நேரடி பதிவிறக்கத்திற்கு APK இணைப்பைச் சேர்க்கவும்."
+      },
+      "description": "My Social Media is queued for public release in the Social Media category. The APK file was not found in the currently connected Google Drive or GitHub repositories, so the download button will activate automatically as soon as you paste the public Google Drive or GitHub Release link into apps.json using Add Link.",
+      "description_i18n": {
+        "en": "My Social Media is queued for public release in the Social Media category. Once you upload the APK to Google Drive (Anyone with the link → Viewer) or GitHub Releases, paste the link via Add Link to activate direct downloads and update the exact feature list here.",
+        "bn": "মাই সোশ্যাল মিডিয়া অ্যাপটি সোশ্যাল মিডিয়া ক্যাটাগরিতে পাবলিক রিলিজের জন্য প্রস্তুত রাখা হয়েছে। বর্তমানে কানেক্ট থাকা Google Drive বা GitHub রিপোজিটরিতে এর APK ফাইল পাওয়া যায়নি। Google Drive (Anyone with the link → Viewer) বা GitHub Releases-এ APK আপলোড করে Add Link টুলে লিংকটি বসালেই এখানে সরাসরি ডাউনলোড চালু হয়ে যাবে এবং অ্যাপটির বিস্তারিত ফিচার আপডেট করা যাবে।",
+        "hi": "माई सोशल मीडिया ऐप सोशल मीडिया कैटेगरी में पब्लिक रिलीज़ के लिए तैयार रखा गया है। अभी जुड़े हुए Google Drive या GitHub रिपॉज़िटरी में इसका APK फ़ाइल नहीं मिला। Google Drive (Anyone with the link → Viewer) या GitHub Releases पर APK अपलोड करके Add Link टूल में लिंक जोड़ते ही यहाँ डायरेक्ट डाउनलोड चालू हो जाएगा और ऐप की पूरी विशेषताएँ अपडेट की जा सकेंगी।",
+        "ta": "மை சோஷியல் மீடியா செயலி சோஷியல் மீடியா பிரிவில் பொது வெளியீட்டிற்குத் தயாராக உள்ளது. தற்போது இணைக்கப்பட்டுள்ள Google Drive அல்லது GitHub கணக்கில் இதன் APK கோப்பு கிடைக்கவில்லை. Google Drive (Anyone with the link → Viewer) அல்லது GitHub Releases இல் APK ஐப் பதிவேற்றி Add Link கருவி மூலம் இணைப்பைச் சேர்த்தவுடன் நேரடி பதிவிறக்கம் இங்கே செயல்படும்."
+      },
+      "host": "Google Drive",
+      "downloadUrl": "",
+      "sha256": "",
+      "accent": "#2b9e8f",
+      "monogram": "MS",
+      "requirements": "Android 8.0 or later",
+      "changelog": [
+        "Created Social Media category listing for My Social Media",
+        "Enabled English, Bengali, Hindi, and Tamil description switcher",
+        "Waiting for APK upload link (Google Drive or GitHub Releases)"
+      ],
+      "changelog_i18n": {
+        "en": [
+          "Created Social Media category listing for My Social Media",
+          "Enabled English, Bengali, Hindi, and Tamil description switcher",
+          "Waiting for APK upload link (Google Drive or GitHub Releases)"
+        ],
+        "bn": [
+          "মাই সোশ্যাল মিডিয়া অ্যাপের জন্য সোশ্যাল মিডিয়া ক্যাটাগরি লিস্টিং তৈরি হয়েছে",
+          "ইংরেজি, বাংলা, হিন্দি ও তামিল ডেসক্রিপশন সুইচার চালু করা হয়েছে",
+          "APK ডাউনলোড লিংকের অপেক্ষায় (Google Drive বা GitHub Releases)"
+        ],
+        "hi": [
+          "माई सोशल मीडिया ऐप के लिए सोशल मीडिया कैटेगरी लिस्टिंग बनाई गई",
+          "अंग्रेज़ी, बांग्ला, हिंदी और तमिल विवरण स्विचर चालू किया गया",
+          "APK डाउनलोड लिंक का इंतज़ार है (Google Drive या GitHub Releases)"
+        ],
+        "ta": [
+          "மை சோஷியல் மீடியா செயலிக்கான சோஷியல் மீடியா பிரிவு பட்டியல் உருவாக்கப்பட்டது",
+          "ஆங்கிலம், வங்காளம், இந்தி மற்றும் தமிழ் விளக்க மாற்றி இயக்கப்பட்டது",
+          "APK பதிவிறக்க இணைப்பிற்காக காத்திருக்கிறது (Google Drive அல்லது GitHub Releases)"
+        ]
+      }
+    },
     {
       "id": "pulseorder-terminal",
       "name": "PulseOrder Terminal",
@@ -51,7 +113,19 @@
       "size": "3.1 MB",
       "updated": "2026-12-31",
       "summary": "Compact Android order terminal build ready for direct download once linked to your Google Drive or GitHub Release.",
+      "summary_i18n": {
+        "en": "Compact 3.1 MB Android order terminal APK build with verified SHA-256 checksum.",
+        "bn": "SHA-256 চেকসামসহ ৩.১ এমবির হালকা অ্যান্ড্রয়েড অর্ডার টার্মিনাল APK বিল্ড।",
+        "hi": "सत्यापित SHA-256 चेकसम के साथ 3.1 MB का हल्का एंड्रॉइड ऑर्डर टर्मिनल APK।",
+        "ta": "சரிபார்க்கப்பட்ட SHA-256 செக்சம் கொண்ட 3.1 MB ஆண்ட்ராய்டு ஆர்டர் டெர்மினல் APK."
+      },
       "description": "PulseOrder Terminal v1.0.0 packaged as a lightweight 3.1 MB Android APK. Upload the APK to your Google Drive (set sharing to 'Anyone with the link → Viewer') or GitHub Releases, then paste the URL into apps.json using the Add Link tool on this page.",
+      "description_i18n": {
+        "en": "PulseOrder Terminal v1.0.0 packaged as a lightweight 3.1 MB Android APK with a verified SHA-256 checksum. Paste a public Google Drive or GitHub Releases link into apps.json using Add Link to enable direct downloads.",
+        "bn": "PulseOrder Terminal v1.0.0 একটি হালকা ৩.১ MB অ্যান্ড্রয়েড APK প্যাকেজ, যার SHA-256 চেকসাম যাচাই করা হয়েছে। সরাসরি ডাউনলোড চালু করতে Google Drive বা GitHub Releases-এর পাবলিক লিংক Add Link টুল দিয়ে apps.json-এ যুক্ত করুন।",
+        "hi": "PulseOrder Terminal v1.0.0 एक हल्का 3.1 MB एंड्रॉइड APK पैकेज है, जिसका SHA-256 चेकसम सत्यापित है। डायरेक्ट डाउनलोड चालू करने के लिए Google Drive या GitHub Releases का पब्लिक लिंक Add Link टूल से apps.json में जोड़ें।",
+        "ta": "PulseOrder Terminal v1.0.0 என்பது சரிபார்க்கப்பட்ட SHA-256 செக்சம் கொண்ட 3.1 MB எடையுள்ள ஆண்ட்ராய்டு APK ஆகும். நேரடி பதிவிறக்கத்தை இயக்க Google Drive அல்லது GitHub Releases இணைப்பை Add Link மூலம் apps.json இல் சேர்க்கவும்."
+      },
       "host": "Google Drive",
       "downloadUrl": "",
       "sha256": "9843b3e4fb2fadf561f7f32fc8ab3f632e64cede26f00ca264b3224d46a3dfce",
@@ -62,7 +136,29 @@
         "Initial v1.0.0 APK package prepared (3.1 MB)",
         "SHA-256 checksum verified for integrity",
         "Waiting for public Google Drive or GitHub Release link"
-      ]
+      ],
+      "changelog_i18n": {
+        "en": [
+          "Initial v1.0.0 APK package prepared (3.1 MB)",
+          "SHA-256 checksum verified for integrity",
+          "Waiting for public Google Drive or GitHub Release link"
+        ],
+        "bn": [
+          "প্রাথমিক v1.0.0 APK প্যাকেজ প্রস্তুত (৩.১ MB)",
+          "ফাইল সুরক্ষার জন্য SHA-256 চেকসাম যাচাই করা হয়েছে",
+          "পাবলিক Google Drive বা GitHub Release লিংকের অপেক্ষায়"
+        ],
+        "hi": [
+          "प्रारंभिक v1.0.0 APK पैकेज तैयार (3.1 MB)",
+          "फ़ाइल सुरक्षा के लिए SHA-256 चेकसम सत्यापित किया गया",
+          "पब्लिक Google Drive या GitHub Release लिंक का इंतज़ार है"
+        ],
+        "ta": [
+          "ஆரம்ப v1.0.0 APK தொகுப்பு தயார் (3.1 MB)",
+          "கோப்புப் பாதுகாப்பிற்காக SHA-256 செக்சம் சரிபார்க்கப்பட்டது",
+          "பொது Google Drive அல்லது GitHub Release இணைப்பிற்காக காத்திருக்கிறது"
+        ]
+      }
     }
   ]
 }
