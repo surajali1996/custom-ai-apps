@@ -2,75 +2,80 @@
   "use strict";
 
   const LANGUAGES = [
-    { code: "en", label: "English", short: "EN", heading: "Description" },
-    { code: "bn", label: "বাংলা", short: "বাংলা", heading: "বিবরণ" },
-    { code: "hi", label: "हिन्दी", short: "हिन्दी", heading: "विवरण" },
-    { code: "ta", label: "தமிழ்", short: "தமிழ்", heading: "விளக்கம்" },
+    { code: "en", label: "English" },
+    { code: "bn", label: "বাংলা" },
+    { code: "hi", label: "हिन्दी" },
+    { code: "ta", label: "தமிழ்" },
   ];
 
-  const INSTALL_STEPS_I18N = {
+  const UI_I18N = {
     en: {
-      heading: "How to install (Android APK)",
-      notesHeading: "Release notes",
+      availableEntries: "Available Entries",
+      counterLedger: "Counter Ledger",
       reviewsHeading: "Reviews & Comments",
       reviewsHint: "React or share how useful this app is before others download it.",
       discussionsLabel: "Open on GitHub Discussions",
-      steps: [
-        "Tap Download to save the APK file to your phone.",
-        "Open the file from your Downloads folder.",
-        "Allow your browser or file manager to install unknown apps if prompted, then tap Install.",
-      ],
+      comingSoonShelf: "Coming Soon",
+      emptyTitle: "Arriving Soon",
+      emptyBody: "New custom apps are being prepared for this counter. Check the Guestbook to request one.",
+      releaseSoon: "Release Coming Soon",
+      downloadApk: "Download APK",
+      reviewsBtn: "Reviews & Comments",
+      openGuestbook: "Open Guestbook",
+      translateLink: "Translate with Google Translate",
+      installHeading: "How to install",
     },
     bn: {
-      heading: "কীভাবে ইনস্টল করবেন (Android APK)",
-      notesHeading: "রিলিজ নোটস",
+      availableEntries: "তালিকাভুক্ত অ্যাপ",
+      counterLedger: "কাউন্টার খাতা",
       reviewsHeading: "রিভিউ ও কমেন্ট",
-      reviewsHint: "অ্যাপটি কতটা কাজের তা রিঅ্যাকশন ও কমেন্টে জানান, যাতে ডাউনলোডের আগে অন্যরা জানতে পারে।",
+      reviewsHint: "অ্যাপটি কতটা কাজের তা রিঅ্যাকশন ও কমেন্টে জানান।",
       discussionsLabel: "GitHub Discussions-এ খুলুন",
-      steps: [
-        "APK ফাইলটি ফোনে সেভ করতে Download বাটনে ট্যাপ করুন।",
-        "আপনার Downloads ফোল্ডার থেকে ফাইলটি খুলুন।",
-        "প্রয়োজনে ব্রাউজার বা ফাইল ম্যানেজারে Unknown apps ইনস্টলের অনুমতি দিয়ে Install করুন।",
-      ],
+      comingSoonShelf: "শীঘ্রই আসছে",
+      emptyTitle: "শীঘ্রই আসছে",
+      emptyBody: "এই কাউন্টারের জন্য নতুন কাস্টম অ্যাপ তৈরি হচ্ছে। কোনো অ্যাপ চাইলে গেস্টবুকে লিখে জানান।",
+      releaseSoon: "ডাউনলোড শীঘ্রই আসছে",
+      downloadApk: "APK ডাউনলোড করুন",
+      reviewsBtn: "রিভিউ ও কমেন্ট",
+      openGuestbook: "গেস্টবুক খুলুন",
+      translateLink: "Google Translate-এ পড়ুন",
+      installHeading: "ইনস্টল পদ্ধতি",
     },
     hi: {
-      heading: "इंस्टॉल कैसे करें (Android APK)",
-      notesHeading: "रिलीज़ नोट्स",
+      availableEntries: "उपलब्ध ऐप्स",
+      counterLedger: "काउंटर खाता",
       reviewsHeading: "समीक्षाएँ और टिप्पणियाँ",
-      reviewsHint: "रिएक्शन दें या कमेंट में बताएं यह ऐप कितना उपयोगी है ताकि डाउनलोड से पहले लोग जान सकें।",
+      reviewsHint: "रिएक्शन दें या कमेंट में बताएं यह ऐप कितना उपयोगी है।",
       discussionsLabel: "GitHub Discussions पर खोलें",
-      steps: [
-        "APK फ़ाइल को अपने फ़ोन में सेव करने के लिए Download पर टैप करें।",
-        "अपने Downloads फ़ोल्डर से फ़ाइल खोलें।",
-        "पूछे जाने पर ब्राउज़र या फ़ाइल मैनेजर को अनजान ऐप्स इंस्टॉल करने की अनुमति दें, फिर Install दबाएं।",
-      ],
+      comingSoonShelf: "जल्द आ रहा है",
+      emptyTitle: "जल्द आ रहा है",
+      emptyBody: "इस काउंटर के लिए नए कस्टम ऐप्स तैयार किए जा रहे हैं। गेस्टबुक में अपना सुझाव लिखें।",
+      releaseSoon: "डाउनलोड जल्द आ रहा है",
+      downloadApk: "APK डाउनलोड करें",
+      reviewsBtn: "समीक्षाएँ और टिप्पणियाँ",
+      openGuestbook: "गेस्टबुक खोलें",
+      translateLink: "Google Translate में पढ़ें",
+      installHeading: "इंस्टॉल कैसे करें",
     },
     ta: {
-      heading: "நிறுவுவது எப்படி (Android APK)",
-      notesHeading: "வெளியீட்டு குறிப்புகள்",
+      availableEntries: "உள்ள செயலிகள்",
+      counterLedger: "கவுண்டர் குறிப்பேடு",
       reviewsHeading: "மதிப்புரைகள் & கருத்துகள்",
-      reviewsHint: "மற்றவர்கள் பதிவிறக்குவதற்கு முன்பு இந்த செயலி எவ்வளவு பயனுள்ளது என்பதைப் பகிரவும்.",
+      reviewsHint: "இந்த செயலி எவ்வளவு பயனுள்ளது என்பதைப் பகிரவும்.",
       discussionsLabel: "GitHub Discussions இல் திறக்கவும்",
-      steps: [
-        "APK கோப்பை உங்கள் போனில் சேமிக்க Download என்பதைத் தட்டவும்.",
-        "உங்கள் Downloads கோப்புறையிலிருந்து கோப்பைத் திறக்கவும்.",
-        "கேட்கப்பட்டால் unknown apps நிறுவ அனுமதி அளித்து Install என்பதைத் தட்டவும்.",
-      ],
+      comingSoonShelf: "விரைவில் வருகிறது",
+      emptyTitle: "விரைவில் வருகிறது",
+      emptyBody: "இந்தப் பிரிவிற்கான புதிய செயலிகள் தயாராகி வருகின்றன. விருந்தினர் புத்தகத்தில் கோரிக்கை வைக்கலாம்.",
+      releaseSoon: "பதிவிறக்கம் விரைவில்",
+      downloadApk: "APK பதிவிறக்கவும்",
+      reviewsBtn: "மதிப்புரைகள் & கருத்துகள்",
+      openGuestbook: "விருந்தினர் புத்தகத்தைத் திறக்கவும்",
+      translateLink: "Google Translate இல் படிக்கவும்",
+      installHeading: "நிறுவும் முறை",
     },
   };
 
-  const DEFAULT_CATEGORIES = [
-    { id: "Social Media", label: "Social Media", subtitle: "Community, chat & social apps", accent: "#2b9e8f" },
-    { id: "Education", label: "Education", subtitle: "Study, quiz & learning apps", accent: "#2d9d78" },
-    { id: "Games", label: "Games", subtitle: "Custom mobile & web games", accent: "#c26d4f" },
-    { id: "AI Tools", label: "AI Tools", subtitle: "Assistants & smart utilities", accent: "#3b8ea5" },
-    { id: "Trading", label: "Trading", subtitle: "Terminals & market tools", accent: "#c98a2e" },
-    { id: "Productivity", label: "Productivity", subtitle: "Notes, workflows & focus", accent: "#5f8d68" },
-    { id: "Utilities", label: "Utilities", subtitle: "Daily helpers & tools", accent: "#6b8299" },
-  ];
-
   const CATEGORY_ICONS = {
-    All: "M4 4h6v6H4V4Zm10 0h6v6h-6V4ZM4 14h6v6H4v-6Zm10 0h6v6h-6v-6Z",
     "Social Media": "M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 20l1.1-5.4A8.4 8.4 0 1 1 21 11.5Z",
     Education: "M12 3 2 8l10 5 10-5-10-5Zm-6 7.5V16c0 1.8 2.7 3.5 6 3.5s6-1.7 6-3.5v-5.5",
     Games: "M6 12h4m-2-2v4m7-2h.01M18 10h.01M7 6h10a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4c-1.5 0-2.5-.8-3.4-1.7a2.2 2.2 0 0 0-3.2 0C9.5 17.2 8.5 18 7 18a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4Z",
@@ -80,62 +85,73 @@
     Utilities: "M14.7 6.3a4 4 0 0 0-5.4 5.4l-5.6 5.6 2.8 2.8 5.6-5.6a4 4 0 0 0 5.4-5.4l-2.3 2.3-2.8-2.8 2.3-2.3Z",
   };
 
-  function detectInitialLang() {
+  function detectLang() {
     try {
-      const saved = localStorage.getItem("mcai-lang");
+      const saved = localStorage.getItem("aca-lang");
       if (saved && LANGUAGES.some((l) => l.code === saved)) return saved;
     } catch {}
-    const browserLang = (navigator.language || "en").toLowerCase();
-    if (browserLang.startsWith("bn")) return "bn";
-    if (browserLang.startsWith("hi")) return "hi";
-    if (browserLang.startsWith("ta")) return "ta";
+    const bl = (navigator.language || "en").toLowerCase();
+    if (bl.startsWith("bn")) return "bn";
+    if (bl.startsWith("hi")) return "hi";
+    if (bl.startsWith("ta")) return "ta";
     return "en";
   }
 
   const state = {
     catalog: {
-      siteName: "My Custom AI App",
-      tagline: "",
+      siteName: "AI Custom App",
       repoUrl: "https://github.com/surajali1996/custom-ai-apps",
-      categories: DEFAULT_CATEGORIES,
+      giscus: {
+        repo: "surajali1996/custom-ai-apps",
+        repoId: "R_kgDOWo55nQ",
+        category: "General",
+        categoryId: "DIC_kwDOWo55nc4DO1Yw",
+      },
+      categories: [],
       apps: [],
     },
-    query: "",
-    activeCategory: "All",
-    descLang: detectInitialLang(),
-    currentDetailApp: null,
+    lang: detectLang(),
+    activeCategoryId: null,
+    activeAppId: null,
+    isEntering: false,
     toastTimer: null,
   };
 
   const els = {
-    brandName: document.getElementById("site-brand-name"),
-    tagline: document.getElementById("site-tagline"),
-    footerCopy: document.getElementById("footer-copy"),
-    repoNavLink: document.getElementById("repo-nav-link"),
-    footerRepoLink: document.getElementById("footer-repo-link"),
-    footerEditLink: document.getElementById("footer-edit-link"),
-    toolEditLink: document.getElementById("tool-edit-github-link"),
-    statTotal: document.getElementById("stat-total-apps"),
-    statCats: document.getElementById("stat-total-categories"),
-    statReady: document.getElementById("stat-ready-apps"),
-    heroStage: document.getElementById("hero-stage"),
-    heroEducationBtn: document.getElementById("hero-education-btn"),
-    categoryDeck: document.getElementById("category-deck"),
-    activeCategoryLabel: document.getElementById("active-category-label"),
-    searchInput: document.getElementById("search-input"),
-    appGrid: document.getElementById("app-grid"),
+    sceneFront: document.getElementById("scene-front"),
+    sceneInside: document.getElementById("scene-inside"),
+    sceneCategory: document.getElementById("scene-category"),
+    shopfrontFrame: document.getElementById("shopfront-frame"),
+    doorwayPortal: document.getElementById("doorway-portal"),
+    doorLeft: document.getElementById("door-left"),
+    doorRight: document.getElementById("door-right"),
+    openShopBtn: document.getElementById("open-shop-btn"),
+    exitShopBtn: document.getElementById("exit-shop-btn"),
+    insideHomeBtn: document.getElementById("inside-home-btn"),
+    categoryHomeBtn: document.getElementById("category-home-btn"),
+    backToShelvesBtn: document.getElementById("back-to-shelves-btn"),
+    fasciaTitle: document.getElementById("fascia-title"),
+    shelfWall: document.getElementById("shelf-wall"),
+    deptSignTitle: document.getElementById("dept-sign-title"),
+    deptSignSub: document.getElementById("dept-sign-sub"),
+    pageIndexLabel: document.getElementById("page-index-label"),
+    pageCountLabel: document.getElementById("page-count-label"),
+    ledgerListHeading: document.getElementById("ledger-list-heading"),
+    ledgerList: document.getElementById("ledger-list"),
+    ledgerDetailPage: document.getElementById("ledger-detail-page"),
+    reviewsSlip: document.getElementById("category-reviews-slip"),
+    slipHeading: document.getElementById("slip-reviews-heading"),
+    slipHint: document.getElementById("slip-reviews-hint"),
+    slipDiscLink: document.getElementById("slip-discussions-link"),
+    categoryGiscusMount: document.getElementById("category-giscus-mount"),
     globalLangSelect: document.getElementById("global-lang-select"),
-    themeToggle: document.getElementById("theme-toggle-btn"),
-    iconMoon: document.getElementById("theme-icon-moon"),
-    iconSun: document.getElementById("theme-icon-sun"),
-    detailModal: document.getElementById("detail-modal"),
-    detailTitle: document.getElementById("detail-title"),
-    detailSubtitle: document.getElementById("detail-subtitle"),
-    detailBody: document.getElementById("detail-body"),
-    detailFooter: document.getElementById("detail-footer"),
-    toolModal: document.getElementById("tool-modal"),
-    openToolBtn: document.getElementById("open-tool-btn"),
-    footerToolBtn: document.getElementById("footer-tool-btn"),
+    catLangSelect: document.getElementById("cat-lang-select"),
+    topbarReviewsBtn: document.getElementById("topbar-reviews-btn"),
+    openGeneralReviewsBtn: document.getElementById("open-general-reviews-btn"),
+    guestbookModal: document.getElementById("guestbook-modal"),
+    guestbookGiscusMount: document.getElementById("guestbook-giscus-mount"),
+    ownerToolsBtn: document.getElementById("owner-tools-btn"),
+    ownerModal: document.getElementById("owner-modal"),
     toolDriveUrl: document.getElementById("tool-drive-url"),
     toolConvertedUrl: document.getElementById("tool-converted-url"),
     toolName: document.getElementById("tool-name"),
@@ -146,205 +162,26 @@
     toolDescBn: document.getElementById("tool-desc-bn"),
     toolDescHi: document.getElementById("tool-desc-hi"),
     toolDescTa: document.getElementById("tool-desc-ta"),
-    toolSha256: document.getElementById("tool-sha256"),
     toolJsonOutput: document.getElementById("tool-json-output"),
     toolCopyBtn: document.getElementById("tool-copy-json-btn"),
+    footerCopy: document.getElementById("footer-copy"),
+    footerRepoLink: document.getElementById("footer-repo-link"),
+    discussionsLink: document.getElementById("discussions-link"),
+    toolEditLink: document.getElementById("tool-edit-github-link"),
     toast: document.getElementById("toast"),
   };
 
-  function safeHttpsUrl(raw) {
+  function safeUrl(raw) {
     if (!raw || typeof raw !== "string") return "";
-    const trimmed = raw.trim();
-    if (!trimmed) return "";
     try {
-      const parsed = new URL(trimmed);
-      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
-        return parsed.href;
-      }
-      return "";
+      const parsed = new URL(raw.trim());
+      return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : "";
     } catch {
       return "";
     }
   }
 
-  function safeColor(raw, fallback = "#38b593") {
-    return typeof raw === "string" && /^#[0-9a-f]{3,8}$/i.test(raw) ? raw : fallback;
-  }
-
-  function setDescLang(lang) {
-    if (!LANGUAGES.some((l) => l.code === lang)) return;
-    state.descLang = lang;
-    els.globalLangSelect.value = lang;
-    try {
-      localStorage.setItem("mcai-lang", lang);
-    } catch {}
-    renderGrid();
-    if (els.detailModal.open && state.currentDetailApp) {
-      renderDetailModalContent(state.currentDetailApp);
-    }
-  }
-
-  function getLocalizedField(app, baseKey, i18nKey, lang) {
-    const map = app[i18nKey];
-    if (map && typeof map === "object" && typeof map[lang] === "string" && map[lang].trim()) {
-      return { text: map[lang], translated: true };
-    }
-    return { text: app[baseKey] || "", translated: lang === "en" };
-  }
-
-  function getLocalizedChangelog(app, lang) {
-    const map = app.changelog_i18n;
-    if (map && typeof map === "object" && Array.isArray(map[lang]) && map[lang].length > 0) {
-      return map[lang];
-    }
-    return Array.isArray(app.changelog) ? app.changelog : [];
-  }
-
-  function convertDriveLink(raw) {
-    const cleaned = (raw || "").trim();
-    if (!cleaned) {
-      return { url: "", host: "Google Drive", error: "" };
-    }
-
-    const patterns = [
-      /drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/i,
-      /drive\.google\.com\/open\?.*?[&?]id=([a-zA-Z0-9_-]+)/i,
-      /drive\.google\.com\/uc\?.*?[&?]id=([a-zA-Z0-9_-]+)/i,
-      /docs\.google\.com\/(?:document|spreadsheets|presentation)\/d\/([a-zA-Z0-9_-]+)/i,
-    ];
-
-    for (const pattern of patterns) {
-      const match = cleaned.match(pattern);
-      if (match && match[1]) {
-        return {
-          url: "https://drive.google.com/uc?export=download&id=" + encodeURIComponent(match[1]),
-          host: "Google Drive",
-          error: "",
-        };
-      }
-    }
-
-    if (/drive\.google\.com/i.test(cleaned)) {
-      return {
-        url: "",
-        host: "Google Drive",
-        error: "Could not find a Drive file ID. Share the file itself (not a folder) and copy its link.",
-      };
-    }
-
-    const valid = safeHttpsUrl(cleaned);
-    if (!valid) {
-      return {
-        url: "",
-        host: "Direct Link",
-        error: "Enter a valid https:// URL or Google Drive share link.",
-      };
-    }
-
-    const host = /github\.com/i.test(valid) ? "GitHub Releases" : "Direct HTTPS";
-    return { url: valid, host, error: "" };
-  }
-
-  function showToast(message) {
-    clearTimeout(state.toastTimer);
-    els.toast.textContent = message;
-    els.toast.classList.add("is-visible");
-    state.toastTimer = setTimeout(() => {
-      els.toast.classList.remove("is-visible");
-    }, 2400);
-  }
-
-  async function copyText(text, label) {
-    try {
-      await navigator.clipboard.writeText(text);
-      showToast(label || "Copied to clipboard");
-    } catch {
-      const area = document.createElement("textarea");
-      area.value = text;
-      area.style.position = "fixed";
-      area.style.opacity = "0";
-      document.body.appendChild(area);
-      area.select();
-      document.execCommand("copy");
-      area.remove();
-      showToast(label || "Copied to clipboard");
-    }
-  }
-
-  function syncThemeIcons() {
-    const isLight = document.documentElement.getAttribute("data-theme") === "light";
-    els.iconSun.style.display = isLight ? "none" : "block";
-    els.iconMoon.style.display = isLight ? "block" : "none";
-  }
-
-  function toggleTheme() {
-    const isLight = document.documentElement.getAttribute("data-theme") === "light";
-    if (isLight) {
-      document.documentElement.removeAttribute("data-theme");
-      try {
-        localStorage.setItem("mcai-theme", "dark");
-      } catch {}
-    } else {
-      document.documentElement.setAttribute("data-theme", "light");
-      try {
-        localStorage.setItem("mcai-theme", "light");
-      } catch {}
-    }
-    syncThemeIcons();
-    syncGiscusTheme();
-  }
-
-  function getGiscusConfig() {
-    const cfg = state.catalog.giscus || {};
-    return {
-      repo: cfg.repo || "surajali1996/custom-ai-apps",
-      repoId: cfg.repoId || "R_kgDOWo55nQ",
-      category: cfg.category || "General",
-      categoryId: cfg.categoryId || "DIC_kwDOWo55nc4DO1Yw",
-    };
-  }
-
-  function getGiscusTheme() {
-    return document.documentElement.getAttribute("data-theme") === "light"
-      ? "light"
-      : "dark_dimmed";
-  }
-
-  function syncGiscusTheme() {
-    const frame = document.querySelector("iframe.giscus-frame");
-    if (!frame || !frame.contentWindow) return;
-    frame.contentWindow.postMessage(
-      { giscus: { setConfig: { theme: getGiscusTheme() } } },
-      "https://giscus.app"
-    );
-  }
-
-  function mountGiscus(container, term, lang) {
-    if (!container) return;
-    container.innerHTML = "";
-    const cfg = getGiscusConfig();
-    const giscusLang = ["en", "hi", "ta"].includes(lang) ? lang : "en";
-
-    const script = document.createElement("script");
-    script.src = "https://giscus.app/client.js";
-    script.async = true;
-    script.crossOrigin = "anonymous";
-    script.setAttribute("data-repo", cfg.repo);
-    script.setAttribute("data-repo-id", cfg.repoId);
-    script.setAttribute("data-category", cfg.category);
-    script.setAttribute("data-category-id", cfg.categoryId);
-    script.setAttribute("data-mapping", "specific");
-    script.setAttribute("data-term", term);
-    script.setAttribute("data-strict", "0");
-    script.setAttribute("data-reactions-enabled", "1");
-    script.setAttribute("data-emit-metadata", "0");
-    script.setAttribute("data-input-position", "top");
-    script.setAttribute("data-theme", getGiscusTheme());
-    script.setAttribute("data-lang", giscusLang);
-    container.appendChild(script);
-  }
-
-  function createSvgIcon(pathD, size = 16) {
+  function createIcon(pathD, size = 24) {
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("width", String(size));
     svg.setAttribute("height", String(size));
@@ -354,707 +191,519 @@
     const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
     path.setAttribute("d", pathD);
     path.setAttribute("stroke", "currentColor");
-    path.setAttribute("stroke-width", "2");
+    path.setAttribute("stroke-width", "1.7");
     path.setAttribute("stroke-linecap", "round");
     path.setAttribute("stroke-linejoin", "round");
     svg.appendChild(path);
     return svg;
   }
 
-  function getMonogram(app) {
-    if (app.monogram && typeof app.monogram === "string") {
-      return app.monogram.slice(0, 2).toUpperCase();
-    }
-    const parts = (app.name || "AI").trim().split(/\s+/);
-    if (parts.length >= 2) {
-      return (parts[0][0] + parts[1][0]).toUpperCase();
-    }
-    return parts[0].slice(0, 2).toUpperCase();
+  function showToast(msg) {
+    clearTimeout(state.toastTimer);
+    els.toast.textContent = msg;
+    els.toast.classList.add("is-visible");
+    state.toastTimer = setTimeout(() => els.toast.classList.remove("is-visible"), 2200);
   }
 
-  function getCategoryAccent(categoryId) {
-    const found = state.catalog.categories.find((c) => c.id === categoryId);
-    return safeColor(found?.accent, "#38b593");
+  async function copyText(text, label) {
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(label || "Copied");
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      showToast(label || "Copied");
+    }
   }
 
-  function getAllCategoryItems() {
-    const base = Array.isArray(state.catalog.categories) && state.catalog.categories.length
-      ? [...state.catalog.categories]
-      : [...DEFAULT_CATEGORIES];
+  function setLanguage(lang) {
+    if (!LANGUAGES.some((l) => l.code === lang)) return;
+    state.lang = lang;
+    els.globalLangSelect.value = lang;
+    els.catLangSelect.value = lang;
+    try {
+      localStorage.setItem("aca-lang", lang);
+    } catch {}
+    renderShelves();
+    if (!els.sceneCategory.hidden && state.activeCategoryId) {
+      renderCategoryCounter(state.activeCategoryId, state.activeAppId, !els.reviewsSlip.hidden);
+    }
+  }
 
-    const known = new Set(base.map((c) => c.id));
-    for (const app of state.catalog.apps) {
-      if (app.category && !known.has(app.category)) {
-        known.add(app.category);
-        base.push({
-          id: app.category,
-          label: app.category,
-          subtitle: "Custom apps",
-          accent: safeColor(app.accent, "#38b593"),
+  function getLocalized(app, baseKey, i18nKey, lang) {
+    const map = app[i18nKey];
+    if (map && typeof map === "object" && typeof map[lang] === "string" && map[lang].trim()) {
+      return { text: map[lang], translated: true };
+    }
+    return { text: app[baseKey] || "", translated: lang === "en" };
+  }
+
+  function getLocalizedNotes(app, lang) {
+    const map = app.changelog_i18n;
+    if (map && typeof map === "object" && Array.isArray(map[lang]) && map[lang].length) {
+      return map[lang];
+    }
+    return Array.isArray(app.changelog) ? app.changelog : [];
+  }
+
+  function mountGiscus(container, term) {
+    if (!container) return;
+    container.innerHTML = "";
+    const cfg = state.catalog.giscus || {};
+    const giscusLang = ["en", "hi", "ta"].includes(state.lang) ? state.lang : "en";
+
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.crossOrigin = "anonymous";
+    script.setAttribute("data-repo", cfg.repo || "surajali1996/custom-ai-apps");
+    script.setAttribute("data-repo-id", cfg.repoId || "R_kgDOWo55nQ");
+    script.setAttribute("data-category", cfg.category || "General");
+    script.setAttribute("data-category-id", cfg.categoryId || "DIC_kwDOWo55nc4DO1Yw");
+    script.setAttribute("data-mapping", "specific");
+    script.setAttribute("data-term", term);
+    script.setAttribute("data-strict", "0");
+    script.setAttribute("data-reactions-enabled", "1");
+    script.setAttribute("data-emit-metadata", "0");
+    script.setAttribute("data-input-position", "top");
+    script.setAttribute("data-theme", "dark_dimmed");
+    script.setAttribute("data-lang", giscusLang);
+    container.appendChild(script);
+  }
+
+  /* Scene Switching */
+  function showScene(target) {
+    els.sceneFront.hidden = target !== "front";
+    els.sceneInside.hidden = target !== "inside";
+    els.sceneCategory.hidden = target !== "category";
+    window.scrollTo({ top: 0, behavior: "instant" });
+
+    if (target !== "category") {
+      els.reviewsSlip.hidden = true;
+      els.categoryGiscusMount.innerHTML = "";
+    }
+    if (target === "front") {
+      state.isEntering = false;
+      els.doorwayPortal.classList.remove("is-open");
+      els.shopfrontFrame.classList.remove("is-entering");
+    }
+  }
+
+  function enterShop() {
+    if (state.isEntering) return;
+    state.isEntering = true;
+    els.doorwayPortal.classList.add("is-open");
+    setTimeout(() => {
+      els.shopfrontFrame.classList.add("is-entering");
+    }, 380);
+    setTimeout(() => {
+      showScene("inside");
+      state.isEntering = false;
+    }, 820);
+  }
+
+  /* Scene 2: Wall-Mounted Shelves */
+  function renderShelves() {
+    els.shelfWall.innerHTML = "";
+    const cats = state.catalog.categories || [];
+    const ui = UI_I18N[state.lang] || UI_I18N.en;
+
+    // Split into architectural wooden wall ledges (4 top, remaining bottom)
+    const rows = [cats.slice(0, 4), cats.slice(4)].filter((r) => r.length > 0);
+
+    for (const rowCats of rows) {
+      const rowEl = document.createElement("div");
+      rowEl.className = "shelf-row";
+
+      const itemsEl = document.createElement("div");
+      itemsEl.className = "shelf-items";
+
+      for (const cat of rowCats) {
+        const catApps = state.catalog.apps.filter((a) => a.category === cat.id);
+        const leadApp = catApps[0] || null;
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "shelf-booth";
+        btn.id = "shelf-" + cat.id.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+        btn.setAttribute("aria-label", `Open ${cat.label} shelf`);
+
+        const objWrap = document.createElement("div");
+        objWrap.className = "shelf-display-object";
+
+        if (leadApp && leadApp.icon) {
+          const img = document.createElement("img");
+          img.src = leadApp.icon;
+          img.alt = leadApp.name;
+          img.className = "shelf-product-img";
+          objWrap.appendChild(img);
+        } else {
+          const box = document.createElement("div");
+          box.className = "shelf-reserved-box";
+          box.appendChild(createIcon(CATEGORY_ICONS[cat.id] || CATEGORY_ICONS.Utilities, 28));
+          const lbl = document.createElement("span");
+          lbl.className = "shelf-reserved-label";
+          lbl.textContent = ui.comingSoonShelf;
+          box.appendChild(lbl);
+          objWrap.appendChild(box);
+        }
+
+        const plaque = document.createElement("div");
+        plaque.className = "shelf-plaque";
+        const name = document.createElement("span");
+        name.className = "plaque-name";
+        name.textContent = cat.label || cat.id;
+        const meta = document.createElement("span");
+        meta.className = "plaque-meta";
+        meta.textContent =
+          catApps.length > 0
+            ? `${catApps.length} ${catApps.length === 1 ? "App" : "Apps"}`
+            : cat.shelfNote || cat.subtitle || "";
+        plaque.append(name, meta);
+
+        btn.append(objWrap, plaque);
+        btn.addEventListener("click", () => {
+          openCategory(cat.id);
         });
-      }
-    }
 
-    return [
-      { id: "All", label: "All Apps", subtitle: "Everything uploaded", accent: "#38b593" },
-      ...base,
-    ];
-  }
-
-  function selectCategory(categoryId, shouldScroll = false) {
-    state.activeCategory = categoryId;
-    els.activeCategoryLabel.textContent =
-      categoryId === "All" ? "All Apps" : categoryId;
-    renderCategoryDeck();
-    renderGrid();
-    if (shouldScroll) {
-      document.getElementById("catalog").scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  }
-
-  function renderCategoryDeck() {
-    els.categoryDeck.innerHTML = "";
-    const items = getAllCategoryItems();
-
-    for (const cat of items) {
-      const count =
-        cat.id === "All"
-          ? state.catalog.apps.length
-          : state.catalog.apps.filter((a) => a.category === cat.id).length;
-
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "category-tile" + (state.activeCategory === cat.id ? " is-active" : "");
-      btn.id = "cat-tile-" + cat.id.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-      btn.setAttribute("aria-pressed", String(state.activeCategory === cat.id));
-
-      const top = document.createElement("div");
-      top.className = "category-tile-top";
-
-      const icon = document.createElement("span");
-      icon.className = "category-icon";
-      icon.style.setProperty("--cat-color", safeColor(cat.accent, "#38b593"));
-      icon.appendChild(createSvgIcon(CATEGORY_ICONS[cat.id] || CATEGORY_ICONS.Utilities, 17));
-
-      const badge = document.createElement("span");
-      badge.className = "category-count";
-      badge.textContent = String(count);
-
-      top.append(icon, badge);
-
-      const copy = document.createElement("div");
-      const name = document.createElement("span");
-      name.className = "category-name";
-      name.textContent = cat.label || cat.id;
-      const sub = document.createElement("span");
-      sub.className = "category-sub";
-      sub.textContent = cat.subtitle || "";
-      copy.append(name, sub);
-
-      btn.append(top, copy);
-      btn.addEventListener("click", () => selectCategory(cat.id, false));
-      els.categoryDeck.appendChild(btn);
-    }
-  }
-
-  function populateCategorySelect() {
-    const items = getAllCategoryItems().filter((c) => c.id !== "All");
-    els.toolCategory.innerHTML = "";
-    for (const cat of items) {
-      const opt = document.createElement("option");
-      opt.value = cat.id;
-      opt.textContent = cat.label || cat.id;
-      els.toolCategory.appendChild(opt);
-    }
-  }
-
-  function renderStats() {
-    const apps = state.catalog.apps;
-    const ready = apps.filter((a) => Boolean(safeHttpsUrl(a.downloadUrl))).length;
-    const catCount = getAllCategoryItems().length - 1;
-    els.statTotal.textContent = String(apps.length);
-    els.statCats.textContent = String(catCount);
-    els.statReady.textContent = String(ready);
-  }
-
-  function getFilteredApps() {
-    const q = state.query.trim().toLowerCase();
-    return state.catalog.apps.filter((app) => {
-      const matchCat =
-        state.activeCategory === "All" || app.category === state.activeCategory;
-      if (!matchCat) return false;
-      if (!q) return true;
-      const haystack = [
-        app.name,
-        app.version,
-        app.category,
-        app.platform,
-        app.summary,
-        app.host,
-        ...(app.summary_i18n ? Object.values(app.summary_i18n) : []),
-      ]
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
-      return haystack.includes(q);
-    });
-  }
-
-  function attachCardTilt(card) {
-    const canHover = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!canHover || reduced) return;
-
-    card.addEventListener("pointermove", (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width;
-      const y = (e.clientY - rect.top) / rect.height;
-      const rx = (0.5 - y) * 8;
-      const ry = (x - 0.5) * 9;
-      card.style.setProperty("--mx", `${(x * 100).toFixed(1)}%`);
-      card.style.setProperty("--my", `${(y * 100).toFixed(1)}%`);
-      card.style.transform = `translateY(-4px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-    });
-
-    card.addEventListener("pointerleave", () => {
-      card.style.transform = "";
-    });
-  }
-
-  function attachHeroParallax() {
-    const stage = els.heroStage;
-    const canHover = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!stage || !canHover || reduced) return;
-
-    const hero = stage.closest(".hero");
-    hero.addEventListener("pointermove", (e) => {
-      const rect = hero.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      stage.style.transform = `rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 10).toFixed(2)}deg)`;
-    });
-
-    hero.addEventListener("pointerleave", () => {
-      stage.style.transform = "";
-    });
-  }
-
-  function buildAppCard(app) {
-    const card = document.createElement("article");
-    card.className = "app-card";
-    card.id = "app-card-" + (app.id || "item");
-
-    const head = document.createElement("div");
-    head.className = "card-head";
-
-    const identity = document.createElement("div");
-    identity.className = "app-identity";
-
-    const badge = document.createElement("div");
-    badge.className = "app-monogram";
-    badge.textContent = getMonogram(app);
-    badge.style.setProperty("--app-color", safeColor(app.accent, getCategoryAccent(app.category)));
-
-    const titleWrap = document.createElement("div");
-    titleWrap.className = "app-title-wrap";
-    const title = document.createElement("h3");
-    title.className = "app-title";
-    title.textContent = app.name || "Untitled App";
-    const platform = document.createElement("div");
-    platform.className = "app-platform";
-    platform.textContent = [app.category || "Custom", app.platform || "Android APK"].join(" · ");
-    titleWrap.append(title, platform);
-    identity.append(badge, titleWrap);
-
-    const downloadHref = safeHttpsUrl(app.downloadUrl);
-    const status = document.createElement("span");
-    status.className = "status-tag " + (downloadHref ? "is-ready" : "is-pending");
-    status.textContent = downloadHref ? "Ready" : "Link pending";
-
-    head.append(identity, status);
-
-    const locSummary = getLocalizedField(app, "summary", "summary_i18n", state.descLang);
-    const summary = document.createElement("p");
-    summary.className = "app-summary";
-    summary.textContent = locSummary.text;
-
-    const meta = document.createElement("div");
-    meta.className = "app-meta";
-    for (const item of ["v" + (app.version || "1.0.0"), app.size || "", app.updated || ""].filter(Boolean)) {
-      const span = document.createElement("span");
-      span.textContent = item;
-      meta.appendChild(span);
-    }
-
-    if (app.description_i18n || app.summary_i18n) {
-      const langTag = document.createElement("span");
-      langTag.className = "lang-badges";
-      const pill = document.createElement("span");
-      pill.className = "lang-mini-pill";
-      pill.textContent = "EN / বাংলা / हि / த";
-      langTag.appendChild(pill);
-      meta.appendChild(langTag);
-    }
-
-    const actions = document.createElement("div");
-    actions.className = "card-actions";
-
-    if (downloadHref) {
-      const dl = document.createElement("a");
-      dl.className = "btn btn-primary btn-sm";
-      dl.href = downloadHref;
-      dl.target = "_blank";
-      dl.rel = "noopener noreferrer";
-      dl.append(
-        createSvgIcon("M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14", 15),
-        document.createTextNode("Download")
-      );
-      actions.appendChild(dl);
-    } else {
-      const addLinkBtn = document.createElement("button");
-      addLinkBtn.type = "button";
-      addLinkBtn.className = "btn btn-pending btn-sm";
-      addLinkBtn.append(
-        createSvgIcon("M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11 4.93M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L13 19.07", 14),
-        document.createTextNode("Add Link")
-      );
-      addLinkBtn.addEventListener("click", () => openToolModal(app));
-      actions.appendChild(addLinkBtn);
-    }
-
-    const detailBtn = document.createElement("button");
-    detailBtn.type = "button";
-    detailBtn.className = "btn btn-secondary btn-sm";
-    detailBtn.textContent = "Details";
-    detailBtn.addEventListener("click", () => openDetailModal(app, false));
-    actions.appendChild(detailBtn);
-
-    const reviewBtn = document.createElement("button");
-    reviewBtn.type = "button";
-    reviewBtn.className = "btn btn-secondary btn-icon btn-sm";
-    reviewBtn.setAttribute("aria-label", `Reviews for ${app.name || "app"}`);
-    reviewBtn.title = "Reviews & Comments";
-    reviewBtn.appendChild(
-      createSvgIcon("M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 20l1.1-5.4A8.4 8.4 0 1 1 21 11.5Z", 15)
-    );
-    reviewBtn.addEventListener("click", () => openDetailModal(app, true));
-    actions.appendChild(reviewBtn);
-
-    card.append(head, summary, meta, actions);
-    attachCardTilt(card);
-    return card;
-  }
-
-  function buildAddSlotCard(preselectedCat) {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "add-card";
-    btn.id = "add-app-slot-card";
-
-    const top = document.createElement("div");
-    const iconWrap = document.createElement("div");
-    iconWrap.className = "add-card-icon";
-    iconWrap.appendChild(createSvgIcon("M12 5v14M5 12h14", 20));
-    const heading = document.createElement("h3");
-    heading.textContent =
-      preselectedCat && preselectedCat !== "All"
-        ? `Add ${preselectedCat} app`
-        : "Add a new custom app";
-    const desc = document.createElement("p");
-    desc.textContent =
-      "Paste a Google Drive link or GitHub Release URL with English, Bengali, Hindi, or Tamil descriptions.";
-    top.append(iconWrap, heading, desc);
-
-    btn.appendChild(top);
-    btn.addEventListener("click", () =>
-      openToolModal(null, preselectedCat && preselectedCat !== "All" ? preselectedCat : "Social Media")
-    );
-    return btn;
-  }
-
-  function renderGrid() {
-    els.appGrid.innerHTML = "";
-    const filtered = getFilteredApps();
-
-    if (filtered.length === 0) {
-      const empty = document.createElement("div");
-      empty.className = "empty-state";
-
-      const icon = document.createElement("div");
-      icon.className = "empty-icon";
-      icon.appendChild(
-        createSvgIcon(CATEGORY_ICONS[state.activeCategory] || CATEGORY_ICONS.Utilities, 24)
-      );
-
-      const h3 = document.createElement("h3");
-      const p = document.createElement("p");
-
-      if (state.query.trim()) {
-        h3.textContent = "No matching apps found";
-        p.textContent = `Nothing matched "${state.query.trim()}" in ${state.activeCategory === "All" ? "all categories" : state.activeCategory}.`;
-      } else {
-        h3.textContent = `No ${state.activeCategory} apps uploaded yet`;
-        p.textContent = `Upload your ${state.activeCategory} APK to Google Drive, then use Add Link to generate its entry in apps.json.`;
+        itemsEl.appendChild(btn);
       }
 
-      const actions = document.createElement("div");
-      actions.className = "empty-actions";
+      const ledge = document.createElement("div");
+      ledge.className = "shelf-ledge";
+      ledge.setAttribute("aria-hidden", "true");
 
-      const addBtn = document.createElement("button");
-      addBtn.type = "button";
-      addBtn.className = "btn btn-primary btn-sm";
-      addBtn.textContent =
-        state.activeCategory === "All"
-          ? "Add First App"
-          : `Add ${state.activeCategory} App`;
-      addBtn.addEventListener("click", () =>
-        openToolModal(null, state.activeCategory === "All" ? "Education" : state.activeCategory)
-      );
+      rowEl.append(itemsEl, ledge);
+      els.shelfWall.appendChild(rowEl);
+    }
+  }
 
-      const resetBtn = document.createElement("button");
-      resetBtn.type = "button";
-      resetBtn.className = "btn btn-secondary btn-sm";
-      resetBtn.textContent = "Show All Apps";
-      resetBtn.addEventListener("click", () => {
-        state.query = "";
-        els.searchInput.value = "";
-        selectCategory("All", false);
-      });
+  /* Scene 3: Category Counter & Open Hardcover Ledger Notebook (খাতা) */
+  function openCategory(catId) {
+    state.activeCategoryId = catId;
+    const catApps = state.catalog.apps.filter((a) => a.category === catId);
+    state.activeAppId = catApps[0]?.id || null;
+    renderCategoryCounter(catId, state.activeAppId, false);
+    showScene("category");
+  }
 
-      actions.append(addBtn, resetBtn);
-      empty.append(icon, h3, p, actions);
-      els.appGrid.appendChild(empty);
+  function renderCategoryCounter(catId, selectedAppId, keepReviewsOpen) {
+    const cat = state.catalog.categories.find((c) => c.id === catId) || {
+      id: catId,
+      label: catId,
+      subtitle: "",
+    };
+    const catApps = state.catalog.apps.filter((a) => a.category === catId);
+    const ui = UI_I18N[state.lang] || UI_I18N.en;
+
+    els.deptSignTitle.textContent = cat.label || cat.id;
+    els.deptSignSub.textContent = cat.subtitle || "";
+    els.pageIndexLabel.textContent = ui.counterLedger;
+    els.ledgerListHeading.textContent = ui.availableEntries;
+    els.pageCountLabel.textContent = String(catApps.length).padStart(2, "0");
+
+    els.ledgerList.innerHTML = "";
+    if (catApps.length === 0) {
+      const li = document.createElement("li");
+      li.className = "ledger-empty-note";
+      li.setAttribute("lang", state.lang);
+      li.textContent = ui.emptyBody;
+      els.ledgerList.appendChild(li);
+      renderEmptySpecPage(cat);
+      els.reviewsSlip.hidden = true;
+      els.categoryGiscusMount.innerHTML = "";
       return;
     }
 
-    for (const app of filtered) {
-      els.appGrid.appendChild(buildAppCard(app));
-    }
+    const activeApp = catApps.find((a) => a.id === selectedAppId) || catApps[0];
+    state.activeAppId = activeApp.id;
 
-    if (!state.query.trim()) {
-      els.appGrid.appendChild(buildAddSlotCard(state.activeCategory));
+    catApps.forEach((app, idx) => {
+      const li = document.createElement("li");
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "ledger-item-btn" + (app.id === activeApp.id ? " is-active" : "");
+
+      const num = document.createElement("span");
+      num.className = "ledger-num";
+      num.textContent = String(idx + 1).padStart(2, "0") + ".";
+
+      const copy = document.createElement("span");
+      copy.className = "ledger-entry-copy";
+      const nm = document.createElement("span");
+      nm.className = "ledger-entry-name";
+      nm.textContent = app.name;
+      const ver = document.createElement("span");
+      ver.className = "ledger-entry-ver";
+      ver.textContent = `v${app.version || "1.0.0"} · ${app.platform || "Android APK"}`;
+      copy.append(nm, ver);
+
+      btn.append(num, copy);
+      btn.addEventListener("click", () => {
+        renderCategoryCounter(catId, app.id, false);
+      });
+      li.appendChild(btn);
+      els.ledgerList.appendChild(li);
+    });
+
+    renderAppSpecPage(activeApp);
+    if (keepReviewsOpen) {
+      openAppReviewsSlip(activeApp);
+    } else {
+      els.reviewsSlip.hidden = true;
+      els.categoryGiscusMount.innerHTML = "";
     }
   }
 
-  function renderDetailModalContent(app) {
-    const lang = state.descLang;
-    const downloadHref = safeHttpsUrl(app.downloadUrl);
-    const strings = INSTALL_STEPS_I18N[lang] || INSTALL_STEPS_I18N.en;
+  function renderEmptySpecPage(cat) {
+    const ui = UI_I18N[state.lang] || UI_I18N.en;
+    els.ledgerDetailPage.innerHTML = "";
+    const wrap = document.createElement("div");
+    wrap.className = "spec-empty";
 
-    els.detailTitle.textContent = app.name || "App Details";
-    els.detailSubtitle.textContent = [
-      "Version " + (app.version || "1.0.0"),
-      app.category || "Custom",
-      app.platform || "Android APK",
-    ].join(" · ");
+    const icon = createIcon(CATEGORY_ICONS[cat.id] || CATEGORY_ICONS.Utilities, 40);
+    icon.style.color = "#8d6d36";
 
-    els.detailBody.innerHTML = "";
+    const h3 = document.createElement("h3");
+    h3.setAttribute("lang", state.lang);
+    h3.textContent = ui.emptyTitle;
 
-    // Language switcher bar specifically for this app's description
-    const langBar = document.createElement("div");
-    langBar.className = "desc-lang-bar";
+    const p = document.createElement("p");
+    p.setAttribute("lang", state.lang);
+    p.textContent = ui.emptyBody;
 
-    const langLabel = document.createElement("span");
-    langLabel.className = "desc-lang-label";
-    langLabel.append(
-      createSvgIcon("M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-9.5 10h19M12 2c2.5 2.7 4 6.2 4 10s-1.5 7.3-4 10c-2.5-2.7-4-6.2-4-10s1.5-7.3 4-10Z", 14),
-      document.createTextNode("Read in")
-    );
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "btn-paper-outline";
+    btn.textContent = ui.openGuestbook;
+    btn.addEventListener("click", openGuestbookModal);
 
-    const pills = document.createElement("div");
-    pills.className = "lang-pills";
-    pills.setAttribute("role", "group");
-    pills.setAttribute("aria-label", "Choose description language");
+    wrap.append(icon, h3, p, btn);
+    els.ledgerDetailPage.appendChild(wrap);
+  }
 
-    for (const item of LANGUAGES) {
-      const pbtn = document.createElement("button");
-      pbtn.type = "button";
-      pbtn.className = "lang-pill" + (lang === item.code ? " is-active" : "");
-      pbtn.id = "detail-lang-" + item.code;
-      pbtn.textContent = item.label;
-      pbtn.setAttribute("aria-pressed", String(lang === item.code));
-      pbtn.addEventListener("click", () => setDescLang(item.code));
-      pills.appendChild(pbtn);
+  function renderAppSpecPage(app) {
+    const lang = state.lang;
+    const ui = UI_I18N[lang] || UI_I18N.en;
+    const dlHref = safeUrl(app.downloadUrl);
+
+    els.ledgerDetailPage.innerHTML = "";
+
+    const pageHead = document.createElement("div");
+    pageHead.className = "page-header";
+    const s1 = document.createElement("span");
+    s1.textContent = app.category || "Custom";
+    const s2 = document.createElement("span");
+    s2.textContent = app.updated || "";
+    pageHead.append(s1, s2);
+    els.ledgerDetailPage.appendChild(pageHead);
+
+    const head = document.createElement("div");
+    head.className = "spec-head";
+    if (app.icon) {
+      const img = document.createElement("img");
+      img.src = app.icon;
+      img.alt = app.name;
+      img.className = "spec-icon";
+      head.appendChild(img);
     }
+    const titleWrap = document.createElement("div");
+    const h3 = document.createElement("h3");
+    h3.className = "spec-title";
+    h3.textContent = app.name;
+    const meta = document.createElement("p");
+    meta.className = "spec-meta-line";
+    meta.textContent = [`v${app.version || "1.0.0"}`, app.size, app.platform].filter(Boolean).join(" · ");
+    titleWrap.append(h3, meta);
+    head.appendChild(titleWrap);
+    els.ledgerDetailPage.appendChild(head);
 
-    langBar.append(langLabel, pills);
-    els.detailBody.appendChild(langBar);
+    // Language switcher right on the notebook page
+    const langRow = document.createElement("div");
+    langRow.className = "paper-lang-row";
+    langRow.setAttribute("role", "group");
+    langRow.setAttribute("aria-label", "Choose description language");
+    for (const item of LANGUAGES) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "paper-lang-btn" + (lang === item.code ? " is-active" : "");
+      b.id = "notebook-lang-" + item.code;
+      b.textContent = item.label;
+      b.addEventListener("click", () => setLanguage(item.code));
+      langRow.appendChild(b);
+    }
+    els.ledgerDetailPage.appendChild(langRow);
 
-    const locDesc = getLocalizedField(app, "description", "description_i18n", lang);
-    const descText = locDesc.text || getLocalizedField(app, "summary", "summary_i18n", lang).text;
+    const locDesc = getLocalized(app, "description", "description_i18n", lang);
+    const p = document.createElement("p");
+    p.className = "spec-description";
+    p.id = "notebook-description";
+    p.setAttribute("lang", lang);
+    p.textContent = locDesc.text;
+    els.ledgerDetailPage.appendChild(p);
 
-    const desc = document.createElement("p");
-    desc.className = "detail-description";
-    desc.id = "detail-description-text";
-    desc.setAttribute("lang", lang);
-    desc.textContent = descText;
-    els.detailBody.appendChild(desc);
-
-    if (!locDesc.translated && descText) {
-      const trRow = document.createElement("div");
-      trRow.className = "lang-translate-row";
-      const note = document.createElement("span");
-      note.textContent = "Showing original text (no built-in translation yet).";
-      const trLink = document.createElement("a");
-      trLink.className = "lang-translate-link";
-      trLink.target = "_blank";
-      trLink.rel = "noopener noreferrer";
-      trLink.href =
+    if (!locDesc.translated && locDesc.text) {
+      const tr = document.createElement("a");
+      tr.className = "paper-translate-link";
+      tr.target = "_blank";
+      tr.rel = "noopener noreferrer";
+      tr.href =
         "https://translate.google.com/?sl=auto&tl=" +
         encodeURIComponent(lang) +
         "&text=" +
-        encodeURIComponent(descText) +
+        encodeURIComponent(locDesc.text) +
         "&op=translate";
-      trLink.textContent = "Open in Google Translate";
-      trRow.append(note, trLink);
-      els.detailBody.appendChild(trRow);
+      tr.textContent = ui.translateLink;
+      els.ledgerDetailPage.appendChild(tr);
     }
 
-    const grid = document.createElement("div");
-    grid.className = "detail-grid";
-    for (const [k, v] of [
-      ["File size", app.size || "Not listed"],
-      ["Updated", app.updated || "Not listed"],
-      ["Host", downloadHref ? app.host || "Direct link" : "Link pending"],
-      ["Requirements", app.requirements || "Android 8.0 or later"],
-    ]) {
-      const box = document.createElement("div");
-      box.className = "detail-kv";
-      const label = document.createElement("div");
-      label.className = "detail-label";
-      label.textContent = k;
-      const val = document.createElement("div");
-      val.className = "detail-value";
-      val.textContent = v;
-      box.append(label, val);
-      grid.appendChild(box);
-    }
-    els.detailBody.appendChild(grid);
-
-    if (app.sha256) {
-      const sec = document.createElement("div");
-      sec.className = "detail-section";
-      const h4 = document.createElement("h4");
-      h4.textContent = "SHA-256 Checksum";
-      const hashBox = document.createElement("div");
-      hashBox.className = "hash-box";
-      const code = document.createElement("code");
-      code.textContent = app.sha256;
-      const copyBtn = document.createElement("button");
-      copyBtn.type = "button";
-      copyBtn.className = "btn btn-secondary btn-sm";
-      copyBtn.textContent = "Copy";
-      copyBtn.addEventListener("click", () => copyText(app.sha256, "SHA-256 copied"));
-      hashBox.append(code, copyBtn);
-      sec.append(h4, hashBox);
-      els.detailBody.appendChild(sec);
-    }
-
-    const notes = getLocalizedChangelog(app, lang);
+    const notes = getLocalizedNotes(app, lang);
     if (notes.length > 0) {
-      const sec = document.createElement("div");
-      sec.className = "detail-section";
-      const h4 = document.createElement("h4");
-      h4.textContent = strings.notesHeading;
       const ul = document.createElement("ul");
-      ul.className = "clean-list";
+      ul.className = "spec-notes";
       ul.setAttribute("lang", lang);
       for (const note of notes) {
         const li = document.createElement("li");
         li.textContent = note;
         ul.appendChild(li);
       }
-      sec.append(h4, ul);
-      els.detailBody.appendChild(sec);
+      els.ledgerDetailPage.appendChild(ul);
     }
 
-    const installSec = document.createElement("div");
-    installSec.className = "detail-section";
-    const ih4 = document.createElement("h4");
-    ih4.textContent = strings.heading;
-    const iol = document.createElement("ol");
-    iol.className = "clean-list";
-    iol.setAttribute("lang", lang);
-    for (const step of strings.steps) {
-      const li = document.createElement("li");
-      li.textContent = step;
-      iol.appendChild(li);
+    if (app.sha256) {
+      const hashBox = document.createElement("div");
+      hashBox.className = "spec-hash";
+      const code = document.createElement("code");
+      code.textContent = "SHA-256: " + app.sha256;
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.textContent = "Copy";
+      copyBtn.addEventListener("click", () => copyText(app.sha256, "SHA-256 copied"));
+      hashBox.append(code, copyBtn);
+      els.ledgerDetailPage.appendChild(hashBox);
     }
-    installSec.append(ih4, iol);
-    els.detailBody.appendChild(installSec);
 
-    // Per-app Giscus reviews & comments thread
-    const commentsBox = document.createElement("div");
-    commentsBox.className = "comments-box";
-    commentsBox.id = "detail-comments-box";
-
-    const commentsHead = document.createElement("div");
-    commentsHead.className = "comments-head";
-    const cTitleWrap = document.createElement("div");
-    const ch4 = document.createElement("h4");
-    ch4.textContent = strings.reviewsHeading;
-    const cHint = document.createElement("p");
-    cHint.className = "comments-hint";
-    cHint.setAttribute("lang", lang);
-    cHint.textContent = strings.reviewsHint;
-    cTitleWrap.append(ch4, cHint);
-
-    const discLink = document.createElement("a");
-    discLink.className = "comments-fallback-link";
-    discLink.target = "_blank";
-    discLink.rel = "noopener noreferrer";
-    discLink.href =
-      (safeHttpsUrl(state.catalog.repoUrl) || "https://github.com/surajali1996/custom-ai-apps").replace(/\/$/, "") +
-      "/discussions";
-    discLink.textContent = strings.discussionsLabel;
-    commentsHead.append(cTitleWrap, discLink);
-
-    const giscusMount = document.createElement("div");
-    giscusMount.className = "giscus-mount";
-    giscusMount.id = "detail-giscus-mount";
-    commentsBox.append(commentsHead, giscusMount);
-    els.detailBody.appendChild(commentsBox);
-
-    mountGiscus(giscusMount, "app:" + (app.id || "custom-app"), lang);
-
-    els.detailFooter.innerHTML = "";
-    const closeBtn = document.createElement("button");
-    closeBtn.type = "button";
-    closeBtn.className = "btn btn-secondary btn-sm";
-    closeBtn.textContent = "Close";
-    closeBtn.addEventListener("click", () => els.detailModal.close());
-    els.detailFooter.appendChild(closeBtn);
-
-    if (downloadHref) {
+    const actions = document.createElement("div");
+    actions.className = "spec-actions";
+    if (dlHref) {
       const dl = document.createElement("a");
-      dl.className = "btn btn-primary btn-sm";
-      dl.href = downloadHref;
+      dl.className = "btn-download";
+      dl.href = dlHref;
       dl.target = "_blank";
       dl.rel = "noopener noreferrer";
       dl.append(
-        createSvgIcon("M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14", 15),
-        document.createTextNode("Download APK")
+        createIcon("M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14", 16),
+        document.createTextNode(ui.downloadApk)
       );
-      els.detailFooter.appendChild(dl);
+      actions.appendChild(dl);
     } else {
-      const linkBtn = document.createElement("button");
-      linkBtn.type = "button";
-      linkBtn.className = "btn btn-primary btn-sm";
-      linkBtn.textContent = "Generate Link Entry";
-      linkBtn.addEventListener("click", () => {
-        els.detailModal.close();
-        openToolModal(app);
-      });
-      els.detailFooter.appendChild(linkBtn);
+      const soon = document.createElement("span");
+      soon.className = "btn-soon";
+      soon.textContent = ui.releaseSoon;
+      actions.appendChild(soon);
     }
+
+    const revBtn = document.createElement("button");
+    revBtn.type = "button";
+    revBtn.className = "btn-paper-outline";
+    revBtn.id = "notebook-reviews-btn";
+    revBtn.append(
+      createIcon("M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 20l1.1-5.4A8.4 8.4 0 1 1 21 11.5Z", 15),
+      document.createTextNode(ui.reviewsBtn)
+    );
+    revBtn.addEventListener("click", () => {
+      openAppReviewsSlip(app);
+      els.reviewsSlip.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    actions.appendChild(revBtn);
+
+    els.ledgerDetailPage.appendChild(actions);
   }
 
-  function openDetailModal(app, scrollToComments = false) {
-    state.currentDetailApp = app;
-    renderDetailModalContent(app);
-    els.detailModal.showModal();
-    if (scrollToComments) {
-      setTimeout(() => {
-        const box = document.getElementById("detail-comments-box");
-        if (box) box.scrollIntoView({ behavior: "smooth", block: "start" });
-      }, 90);
+  function openAppReviewsSlip(app) {
+    const ui = UI_I18N[state.lang] || UI_I18N.en;
+    els.slipHeading.textContent = `${app.name} — ${ui.reviewsHeading}`;
+    els.slipHint.textContent = ui.reviewsHint;
+    els.slipDiscLink.textContent = ui.discussionsLabel;
+    els.reviewsSlip.hidden = false;
+    mountGiscus(els.categoryGiscusMount, "app:" + (app.id || "custom-app"));
+  }
+
+  function openGuestbookModal() {
+    mountGiscus(els.guestbookGiscusMount, "site:general-feedback");
+    els.guestbookModal.showModal();
+  }
+
+  /* Quiet Owner Tools: Google Drive Direct Link Converter */
+  function convertDriveLink(raw) {
+    const cleaned = (raw || "").trim();
+    if (!cleaned) return { url: "", host: "Google Drive", error: "" };
+
+    const patterns = [
+      /drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/i,
+      /drive\.google\.com\/open\?.*?[&?]id=([a-zA-Z0-9_-]+)/i,
+      /drive\.google\.com\/uc\?.*?[&?]id=([a-zA-Z0-9_-]+)/i,
+    ];
+    for (const p of patterns) {
+      const m = cleaned.match(p);
+      if (m && m[1]) {
+        return {
+          url: "https://drive.google.com/uc?export=download&id=" + encodeURIComponent(m[1]),
+          host: "Google Drive",
+          error: "",
+        };
+      }
     }
+    const valid = safeUrl(cleaned);
+    if (!valid) {
+      return { url: "", host: "Direct Link", error: "Paste a valid Google Drive file link or https:// URL." };
+    }
+    return {
+      url: valid,
+      host: /github\.com/i.test(valid) ? "GitHub Releases" : "Direct HTTPS",
+      error: "",
+    };
   }
 
-  function openGeneralReviewsModal() {
-    state.currentDetailApp = null;
-    const lang = state.descLang;
-    const strings = INSTALL_STEPS_I18N[lang] || INSTALL_STEPS_I18N.en;
-
-    els.detailTitle.textContent = strings.reviewsHeading;
-    els.detailSubtitle.textContent = "My Custom AI App · Site Feedback & App Requests";
-    els.detailBody.innerHTML = "";
-
-    const desc = document.createElement("p");
-    desc.className = "detail-description";
-    desc.setAttribute("lang", lang);
-    desc.textContent = strings.reviewsHint;
-    els.detailBody.appendChild(desc);
-
-    const giscusMount = document.createElement("div");
-    giscusMount.className = "giscus-mount";
-    giscusMount.id = "general-giscus-mount";
-    els.detailBody.appendChild(giscusMount);
-    mountGiscus(giscusMount, "site:general-feedback", lang);
-
-    els.detailFooter.innerHTML = "";
-    const discLink = document.createElement("a");
-    discLink.className = "btn btn-secondary btn-sm";
-    discLink.target = "_blank";
-    discLink.rel = "noopener noreferrer";
-    discLink.href =
-      (safeHttpsUrl(state.catalog.repoUrl) || "https://github.com/surajali1996/custom-ai-apps").replace(/\/$/, "") +
-      "/discussions";
-    discLink.textContent = strings.discussionsLabel;
-
-    const closeBtn = document.createElement("button");
-    closeBtn.type = "button";
-    closeBtn.className = "btn btn-primary btn-sm";
-    closeBtn.textContent = "Close";
-    closeBtn.addEventListener("click", () => els.detailModal.close());
-    els.detailFooter.append(discLink, closeBtn);
-
-    els.detailModal.showModal();
-  }
-
-  function updateToolOutput() {
-    const result = convertDriveLink(els.toolDriveUrl.value);
+  function updateOwnerOutput() {
+    const res = convertDriveLink(els.toolDriveUrl.value);
     if (els.toolDriveUrl.value.trim()) {
       els.toolConvertedUrl.hidden = false;
-      if (result.error) {
-        els.toolConvertedUrl.className = "converter-output is-error";
-        els.toolConvertedUrl.textContent = result.error;
-      } else {
-        els.toolConvertedUrl.className = "converter-output";
-        els.toolConvertedUrl.textContent = `Direct URL (${result.host}): ${result.url}`;
-      }
+      els.toolConvertedUrl.className = "converter-output" + (res.error ? " is-error" : "");
+      els.toolConvertedUrl.textContent = res.error || `Direct URL (${res.host}): ${res.url}`;
     } else {
       els.toolConvertedUrl.hidden = true;
     }
 
-    const name = els.toolName.value.trim() || "New Custom App";
-    const category = els.toolCategory.value || "Social Media";
-    const id = name
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "");
-    const today = new Date().toISOString().slice(0, 10);
-
-    const enDesc =
-      els.toolSummary.value.trim() ||
-      `Custom ${category} build hosted on ${result.host}.`;
-    const bnDesc = els.toolDescBn.value.trim();
-    const hiDesc = els.toolDescHi.value.trim();
-    const taDesc = els.toolDescTa.value.trim();
-
+    const name = els.toolName.value.trim() || "New App";
+    const cat = els.toolCategory.value || "Games";
+    const enDesc = els.toolSummary.value.trim() || `Custom ${cat} app.`;
     const descMap = { en: enDesc };
-    if (bnDesc) descMap.bn = bnDesc;
-    if (hiDesc) descMap.hi = hiDesc;
-    if (taDesc) descMap.ta = taDesc;
+    if (els.toolDescBn.value.trim()) descMap.bn = els.toolDescBn.value.trim();
+    if (els.toolDescHi.value.trim()) descMap.hi = els.toolDescHi.value.trim();
+    if (els.toolDescTa.value.trim()) descMap.ta = els.toolDescTa.value.trim();
 
     const entry = {
-      id: id || "new-app",
+      id: name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "new-app",
       name,
       version: els.toolVersion.value.trim() || "1.0.0",
       platform: "Android APK",
-      category,
-      size: els.toolSize.value.trim() || "0 MB",
-      updated: today,
+      category: cat,
+      size: els.toolSize.value.trim() || "Release build",
+      updated: new Date().toISOString().slice(0, 10),
       summary: enDesc,
       summary_i18n: descMap,
       description: enDesc,
       description_i18n: descMap,
-      host: result.host,
-      downloadUrl: result.url,
-      sha256: els.toolSha256.value.trim(),
-      accent: getCategoryAccent(category),
-      monogram: getMonogram({ name }),
+      host: res.host,
+      downloadUrl: res.url,
+      sha256: "",
       requirements: "Android 8.0 or later",
       changelog: ["Initial release"],
     };
@@ -1062,58 +711,28 @@
     els.toolJsonOutput.textContent = JSON.stringify(entry, null, 2);
   }
 
-  function openToolModal(prefill, defaultCategory = "Social Media") {
-    if (prefill) {
-      els.toolDriveUrl.value = prefill.downloadUrl || "";
-      els.toolName.value = prefill.name || "";
-      els.toolVersion.value = prefill.version || "1.0.0";
-      els.toolCategory.value = prefill.category || defaultCategory;
-      els.toolSize.value = prefill.size || "";
-      els.toolSummary.value = prefill.description || prefill.summary || "";
-      els.toolDescBn.value = prefill.description_i18n?.bn || prefill.summary_i18n?.bn || "";
-      els.toolDescHi.value = prefill.description_i18n?.hi || prefill.summary_i18n?.hi || "";
-      els.toolDescTa.value = prefill.description_i18n?.ta || prefill.summary_i18n?.ta || "";
-      els.toolSha256.value = prefill.sha256 || "";
-    } else {
-      els.toolDriveUrl.value = "";
-      els.toolName.value = "";
-      els.toolVersion.value = "1.0.0";
-      els.toolCategory.value = defaultCategory;
-      els.toolSize.value = "";
-      els.toolSummary.value = "";
-      els.toolDescBn.value = "";
-      els.toolDescHi.value = "";
-      els.toolDescTa.value = "";
-      els.toolSha256.value = "";
-    }
-    updateToolOutput();
-    els.toolModal.showModal();
-    setTimeout(() => els.toolDriveUrl.focus(), 40);
-  }
-
   function bindEvents() {
-    els.themeToggle.addEventListener("click", toggleTheme);
-
-    els.globalLangSelect.value = state.descLang;
-    els.globalLangSelect.addEventListener("change", (e) => {
-      setDescLang(e.target.value);
+    [els.openShopBtn, els.doorLeft, els.doorRight].forEach((el) => {
+      el.addEventListener("click", enterShop);
     });
 
-    els.heroEducationBtn.addEventListener("click", () => {
-      selectCategory("Education", true);
-    });
+    els.exitShopBtn.addEventListener("click", () => showScene("front"));
+    els.insideHomeBtn.addEventListener("click", () => showScene("front"));
+    els.categoryHomeBtn.addEventListener("click", () => showScene("front"));
+    els.backToShelvesBtn.addEventListener("click", () => showScene("inside"));
 
-    els.searchInput.addEventListener("input", (e) => {
-      state.query = e.target.value;
-      renderGrid();
-    });
+    els.globalLangSelect.value = state.lang;
+    els.catLangSelect.value = state.lang;
+    els.globalLangSelect.addEventListener("change", (e) => setLanguage(e.target.value));
+    els.catLangSelect.addEventListener("change", (e) => setLanguage(e.target.value));
 
-    els.openToolBtn.addEventListener("click", () =>
-      openToolModal(null, state.activeCategory === "All" ? "Social Media" : state.activeCategory)
-    );
-    els.footerToolBtn.addEventListener("click", () =>
-      openToolModal(null, state.activeCategory === "All" ? "Social Media" : state.activeCategory)
-    );
+    els.topbarReviewsBtn.addEventListener("click", openGuestbookModal);
+    els.openGeneralReviewsBtn.addEventListener("click", openGuestbookModal);
+
+    els.ownerToolsBtn.addEventListener("click", () => {
+      updateOwnerOutput();
+      els.ownerModal.showModal();
+    });
 
     for (const input of [
       els.toolDriveUrl,
@@ -1125,15 +744,14 @@
       els.toolDescBn,
       els.toolDescHi,
       els.toolDescTa,
-      els.toolSha256,
     ]) {
-      input.addEventListener("input", updateToolOutput);
-      input.addEventListener("change", updateToolOutput);
+      input.addEventListener("input", updateOwnerOutput);
+      input.addEventListener("change", updateOwnerOutput);
     }
 
-    els.toolCopyBtn.addEventListener("click", () => {
-      copyText(els.toolJsonOutput.textContent, "apps.json entry copied");
-    });
+    els.toolCopyBtn.addEventListener("click", () =>
+      copyText(els.toolJsonOutput.textContent, "apps.json entry copied")
+    );
 
     document.querySelectorAll("[data-close-modal]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1142,81 +760,59 @@
       });
     });
 
-    const generalReviewsBtn = document.getElementById("open-general-reviews-btn");
-    if (generalReviewsBtn) {
-      generalReviewsBtn.addEventListener("click", openGeneralReviewsModal);
-    }
-
-    els.detailModal.addEventListener("close", () => {
-      els.detailBody.innerHTML = "";
+    els.guestbookModal.addEventListener("close", () => {
+      els.guestbookGiscusMount.innerHTML = "";
     });
 
-    for (const modal of [els.detailModal, els.toolModal]) {
-      modal.addEventListener("click", (e) => {
-        if (e.target === modal) modal.close();
+    [els.guestbookModal, els.ownerModal].forEach((m) => {
+      m.addEventListener("click", (e) => {
+        if (e.target === m) m.close();
       });
-    }
-
-    document.addEventListener("keydown", (e) => {
-      if (
-        e.key === "/" &&
-        document.activeElement !== els.searchInput &&
-        !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName) &&
-        !els.detailModal.open &&
-        !els.toolModal.open
-      ) {
-        e.preventDefault();
-        els.searchInput.focus();
-      }
     });
   }
 
   async function init() {
-    syncThemeIcons();
-    attachHeroParallax();
     bindEvents();
-
     try {
-      const response = await fetch("apps.json", { cache: "no-store" });
-      if (!response.ok) throw new Error("Failed to load apps.json");
-      const data = await response.json();
+      const res = await fetch("apps.json", { cache: "no-store" });
+      if (!res.ok) throw new Error("Failed");
+      const data = await res.json();
       state.catalog = {
         ...state.catalog,
         ...data,
-        categories: Array.isArray(data.categories) && data.categories.length
-          ? data.categories
-          : DEFAULT_CATEGORIES,
+        categories: Array.isArray(data.categories) ? data.categories : [],
         apps: Array.isArray(data.apps) ? data.apps : [],
       };
     } catch {
-      showToast("Could not load apps.json");
+      showToast("Could not load catalog");
     }
 
-    const name = state.catalog.siteName || "My Custom AI App";
-    els.brandName.textContent = name;
-    document.title = name + " — Custom App Downloads";
-    if (state.catalog.tagline) {
-      els.tagline.textContent = state.catalog.tagline;
-    }
+    const name = state.catalog.siteName || "AI Custom App";
+    els.fasciaTitle.textContent = name;
+    els.insideHomeBtn.textContent = name;
+    els.categoryHomeBtn.textContent = name;
+    document.title = name + " — Digital App Boutique";
     els.footerCopy.textContent = "© " + new Date().getFullYear() + " " + name;
 
-    const repoUrl = safeHttpsUrl(state.catalog.repoUrl);
+    const repoUrl = safeUrl(state.catalog.repoUrl);
     if (repoUrl) {
-      const cleanRepo = repoUrl.replace(/\/$/, "");
-      els.repoNavLink.href = cleanRepo;
-      els.footerRepoLink.href = cleanRepo;
-      const editUrl = cleanRepo + "/edit/main/apps.json";
-      els.footerEditLink.href = editUrl;
-      els.toolEditLink.href = editUrl;
-      const discLink = document.getElementById("discussions-link");
-      if (discLink) discLink.href = cleanRepo + "/discussions";
+      const clean = repoUrl.replace(/\/$/, "");
+      els.footerRepoLink.href = clean;
+      els.discussionsLink.href = clean + "/discussions";
+      els.slipDiscLink.href = clean + "/discussions";
+      els.toolEditLink.href = clean + "/edit/main/apps.json";
     }
 
-    populateCategorySelect();
-    renderStats();
-    renderCategoryDeck();
-    renderGrid();
-    updateToolOutput();
+    els.toolCategory.innerHTML = "";
+    for (const c of state.catalog.categories) {
+      const opt = document.createElement("option");
+      opt.value = c.id;
+      opt.textContent = c.label || c.id;
+      els.toolCategory.appendChild(opt);
+    }
+
+    renderShelves();
+    updateOwnerOutput();
   }
 
   init();

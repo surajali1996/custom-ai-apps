@@ -1,23 +1,10 @@
-# My Custom AI App
+# AI Custom App
 
-A modern, 3D-styled static app hub hosted on **GitHub Pages** for showcasing and sharing custom-built apps by category: **Social Media**, **Education**, **Games**, **AI Tools**, **Trading**, **Productivity**, and **Utilities**.
+An interactive boutique digital storefront hosted on **GitHub Pages**.
 
-## Features
+- **Storefront entrance:** Modern glass-and-walnut shop facade headed by **AI Custom App**, featuring double `PULL` / `PUSH` glass doors and a hanging `OPEN` plaque with a 3D door-opening animation.
+- **Inside the shop:** Illuminated walnut wall-mounted display shelves with brass department plaques for **Social Media**, **Education**, **Games**, **AI Tools**, **Trading**, **Productivity**, and **Utilities**.
+- **Category notebooks ("খাতা"):** Clicking any shelf opens its counter signboard and a hardcover ruled ledger notebook listing every app in that category, complete with **English**, **বাংলা**, **हिन्दी**, and **தமிழ்** descriptions, SHA-256 verification, direct downloads, and per-app **Giscus** community reviews.
+- **Owner Tools:** Quietly tucked in the footer to convert Google Drive share links into direct download URLs and generate `apps.json` entries.
 
-- **Tactile 3D UI** — floating studio artwork, subtle tilt parallax cards, light/dark studio toggle, and responsive mobile/desktop layout (4×2 category deck on desktop, 2×4 on mobile).
-- **Multi-language app descriptions** — every app supports **English (`en`)**, **বাংলা (`bn`)**, **हिन्दी (`hi`)**, and **தமிழ் (`ta`)** directly inside the Details modal, with browser language auto-detection and a one-click Google Translate fallback for apps without built-in translations yet.
-- **Per-app Reviews & Comments (Giscus)** — backed by GitHub Discussions (`General` category) with reactions and isolated threads per app (`app:<id>`) plus a general site feedback thread. *(Repo owner: install the free [giscus GitHub App](https://github.com/apps/giscus) on `surajali1996/custom-ai-apps` once to activate posting inside the embedded widget.)*
-- **Built-in Google Drive Link Tool** — paste any Google Drive share URL to generate a direct download link (`uc?export=download&id=...`) and a ready-to-paste `apps.json` entry.
-
-## Add or update an app
-
-1. Upload your `.apk` or app file to Google Drive with sharing set to **Anyone with the link → Viewer** (or attach it to a **GitHub Release**).
-2. Click **Add Link** on the site, paste the URL, select the category (`Social Media`, `Education`, `Games`, etc.), optionally enter Bengali/Hindi/Tamil descriptions, and click **Copy JSON Entry**.
-3. Paste the entry into [`apps.json`](apps.json) and commit to `main`.
-
-## Hide your GitHub username with a free domain
-
-Connect this public repository (`surajali1996/custom-ai-apps`) to:
-- **Cloudflare Pages** → `yourbrand.pages.dev`
-- **Netlify** → `yourbrand.netlify.app`
-- **`is-a.dev`** → `yourbrand.is-a.dev`
+> Repo owner setup for embedded comments: install the free [giscus GitHub App](https://github.com/apps/giscus) on `surajali1996/custom-ai-apps` once.

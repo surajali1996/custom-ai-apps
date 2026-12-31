@@ -3,377 +3,343 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Custom AI App — Custom App Downloads</title>
+    <title>AI Custom App — Digital App Boutique</title>
     <meta
       name="description"
-      content="Explore and download custom-built AI, Education, Trading, Productivity, and Utility apps via Google Drive or GitHub Releases."
+      content="Step inside AI Custom App — a modern boutique storefront of custom-built apps organized on wall shelves with multilingual notebooks and community reviews."
     />
-    <meta property="og:title" content="My Custom AI App — Custom App Downloads" />
+    <meta property="og:title" content="AI Custom App" />
     <meta
       property="og:description"
-      content="Modern 3D app hub for Education, AI Tools, Trading, and custom Android APK builds."
+      content="Step inside AI Custom App to browse Social Media, Education, Games, AI Tools, Trading, and more."
     />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script>
-      (function () {
-        try {
-          var saved = localStorage.getItem("mcai-theme");
-          if (saved === "light") {
-            document.documentElement.setAttribute("data-theme", "light");
-          }
-        } catch (e) {}
-      })();
-    </script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="#top" class="brand" id="brand-link">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path
-                d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M12 12v9M12 12l8-4.5M12 12 4 7.5"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </span>
-          <span class="brand-text" id="site-brand-name">My Custom AI App</span>
-        </a>
+    <!-- SCENE 1: MODERN BOUTIQUE STOREFRONT -->
+    <section class="scene scene-front is-active" id="scene-front" aria-label="AI Custom App Storefront">
+      <div class="front-backdrop" aria-hidden="true"></div>
 
-        <nav class="header-actions" aria-label="Primary actions">
-          <label for="global-lang-select" class="sr-only">Description language</label>
-          <select id="global-lang-select" class="lang-header-select" title="App description language">
-            <option value="en">EN</option>
-            <option value="bn">বাংলা</option>
-            <option value="hi">हिन्दी</option>
-            <option value="ta">தமிழ்</option>
-          </select>
-          <button
-            type="button"
-            class="btn btn-secondary btn-sm"
-            id="open-tool-btn"
-          >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path
-                d="M12 5v14M5 12h14"
-                stroke="currentColor"
-                stroke-width="2.1"
-                stroke-linecap="round"
-              />
-            </svg>
-            <span>Add Link</span>
-          </button>
-          <a
-            href="https://github.com/surajali1996/custom-ai-apps"
-            class="btn btn-ghost btn-sm btn-label-hide-sm"
-            id="repo-nav-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
-          <button
-            type="button"
-            class="btn btn-ghost btn-icon btn-sm"
-            id="theme-toggle-btn"
-            aria-label="Toggle color theme"
-            title="Toggle light or dark studio theme"
-          >
-            <svg
-              id="theme-icon-sun"
-              width="17"
-              height="17"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
+      <div class="shopfront-frame" id="shopfront-frame">
+        <!-- Upper Fascia Signboard -->
+        <header class="fascia-beam">
+          <div class="fascia-lights" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <h1 class="fascia-title" id="fascia-title">AI Custom App</h1>
+          <div class="fascia-brass-rule" aria-hidden="true"></div>
+        </header>
+
+        <!-- Architectural Shop Facade: Display Windows + 3D Double Glass Doors -->
+        <div class="facade-body">
+          <!-- Left Display Window -->
+          <div class="display-window" aria-hidden="true">
+            <div class="window-glass-sheen"></div>
+            <div class="window-interior">
+              <div class="window-spot"></div>
+              <div class="window-shelf">
+                <img src="assets/icon-social.jpg" alt="" class="window-box-icon" />
+                <span class="window-plaque">Social</span>
+              </div>
+              <div class="window-shelf window-shelf-lower">
+                <div class="window-standee"></div>
+                <div class="window-standee window-standee-sm"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center 3D Double Glass Entrance Doors -->
+          <div class="doorway-portal" id="doorway-portal">
+            <!-- Warm illuminated shop interior visible behind the doors -->
+            <div class="portal-interior" aria-hidden="true">
+              <div class="portal-glow"></div>
+              <div class="portal-shelf-hint"></div>
+              <div class="portal-shelf-hint portal-shelf-hint-2"></div>
+            </div>
+
+            <!-- Left Glass Door (PULL) -->
+            <button
+              type="button"
+              class="glass-door door-left"
+              id="door-left"
+              aria-label="Open shop — pull left door"
             >
-              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
-              <path
-                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-              />
-            </svg>
-            <svg
-              id="theme-icon-moon"
-              width="17"
-              height="17"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-              style="display: none"
+              <span class="door-frame-inset">
+                <span class="door-reflection"></span>
+                <span class="door-decal">PULL</span>
+                <span class="door-handle handle-right" aria-hidden="true"></span>
+              </span>
+            </button>
+
+            <!-- Right Glass Door (PUSH) -->
+            <button
+              type="button"
+              class="glass-door door-right"
+              id="door-right"
+              aria-label="Open shop — push right door"
             >
-              <path
-                d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.8 6.8 0 0 0 9.8 9.8Z"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </button>
-        </nav>
+              <span class="door-frame-inset">
+                <span class="door-reflection"></span>
+                <span class="door-decal">PUSH</span>
+                <span class="door-handle handle-left" aria-hidden="true"></span>
+              </span>
+            </button>
+
+            <!-- Hanging Brass OPEN Plaque -->
+            <button
+              type="button"
+              class="open-sign"
+              id="open-shop-btn"
+              aria-label="Enter AI Custom App shop"
+            >
+              <span class="sign-chain" aria-hidden="true"></span>
+              <span class="sign-board">
+                <span class="sign-inner">OPEN</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- Right Display Window -->
+          <div class="display-window" aria-hidden="true">
+            <div class="window-glass-sheen"></div>
+            <div class="window-interior">
+              <div class="window-spot"></div>
+              <div class="window-shelf">
+                <img src="assets/icon-pulse.jpg" alt="" class="window-box-icon" />
+                <span class="window-plaque">Trading</span>
+              </div>
+              <div class="window-shelf window-shelf-lower">
+                <div class="window-standee window-standee-sm"></div>
+                <div class="window-standee"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Threshold / Base Plinth -->
+        <div class="facade-plinth" aria-hidden="true">
+          <div class="plinth-step"></div>
+          <div class="sidewalk-glow"></div>
+        </div>
       </div>
-    </header>
 
-    <main id="top">
-      <section class="hero">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="hero-eyebrow">Custom App Hub</p>
-            <h1>Every custom app, in one studio.</h1>
-            <p class="hero-subtitle" id="site-tagline">
-              Custom-built apps, organized by category and ready for direct download via Google Drive or GitHub Releases.
-            </p>
-            <div class="hero-actions">
-              <a href="#categories" class="btn btn-primary btn-lg" id="hero-explore-btn">
-                Browse Categories
-              </a>
-              <button
-                type="button"
-                class="btn btn-secondary btn-lg"
-                id="hero-education-btn"
-              >
-                Explore Education
-              </button>
-            </div>
+      <p class="front-hint">Tap <strong>OPEN</strong> or pull the door to step inside</p>
+    </section>
 
-            <div class="stats-row" aria-label="Catalog summary">
-              <div class="stat-item">
-                <span class="stat-value" id="stat-total-apps">0</span>
-                <span class="stat-label">Listed builds</span>
-              </div>
-              <div class="stat-item">
-                <span class="stat-value" id="stat-total-categories">0</span>
-                <span class="stat-label">Categories</span>
-              </div>
-              <div class="stat-item">
-                <span class="stat-value" id="stat-ready-apps">0</span>
-                <span class="stat-label">Direct links ready</span>
-              </div>
-            </div>
-          </div>
+    <!-- SCENE 2: INSIDE THE SHOP — WALL-MOUNTED SHELVES & COUNTERS -->
+    <section class="scene scene-inside" id="scene-inside" aria-label="Inside AI Custom App" hidden>
+      <header class="interior-topbar">
+        <div class="topbar-inner">
+          <button type="button" class="nav-btn" id="exit-shop-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 18 9 12l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Front Door</span>
+          </button>
 
-          <div class="hero-visual">
-            <div class="hero-stage" id="hero-stage">
-              <div class="hero-render-wrap">
-                <img
-                  src="assets/hero-3d.jpg"
-                  alt="Floating 3D ceramic and frosted glass app modules"
-                  class="hero-render"
-                  width="1024"
-                  height="1024"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+          <button type="button" class="topbar-brand" id="inside-home-btn">
+            AI Custom App
+          </button>
 
-      <section class="categories-section" id="categories" aria-label="App categories">
-        <div class="container">
-          <div class="section-head">
-            <h2 class="section-title">Browse by Category</h2>
-            <p class="section-note">Select a category like Education to view every uploaded app inside it.</p>
-          </div>
-          <div class="category-deck" id="category-deck" role="group" aria-label="Category filter cards"></div>
-        </div>
-      </section>
-
-      <section class="catalog-section" id="catalog" aria-label="App downloads">
-        <div class="container">
-          <div class="toolbar">
-            <div class="search-wrap">
-              <label for="search-input" class="sr-only">Search apps</label>
-              <svg
-                class="search-icon"
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                aria-hidden="true"
-              >
-                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
-                <path
-                  d="m20 20-3.5-3.5"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                />
+          <div class="topbar-right">
+            <label for="global-lang-select" class="sr-only">Language</label>
+            <select id="global-lang-select" class="lang-select" title="App description language">
+              <option value="en">EN</option>
+              <option value="bn">বাংলা</option>
+              <option value="hi">हिन्दी</option>
+              <option value="ta">தமிழ்</option>
+            </select>
+            <button type="button" class="nav-btn nav-btn-icon" id="topbar-reviews-btn" aria-label="Guestbook and Reviews" title="Guestbook & Reviews">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 20l1.1-5.4A8.4 8.4 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
-              <input
-                type="search"
-                id="search-input"
-                class="search-input"
-                placeholder="Search apps, Education, AI Tools, versions..."
-                autocomplete="off"
-              />
-              <kbd class="search-kbd" aria-hidden="true">/</kbd>
-            </div>
+            </button>
+          </div>
+        </div>
+      </header>
 
-            <div class="active-filter-bar" id="active-filter-bar">
-              <span>Showing: <strong id="active-category-label">All Apps</strong></span>
+      <main class="shop-interior">
+        <div class="interior-container">
+          <!-- Department Wall Intro -->
+          <div class="interior-heading">
+            <p class="interior-kicker">Inside the Shop</p>
+            <h2 class="interior-title">Choose a Counter</h2>
+            <p class="interior-sub">Browse our wall shelves by category and open the ledger notebook to inspect every app.</p>
+          </div>
+
+          <!-- Wall-Mounted Wooden Shelves (Dynamic) -->
+          <div class="shelf-wall" id="shelf-wall" aria-label="Category wall shelves"></div>
+
+          <!-- Reception / Guestbook Counter -->
+          <div class="reception-counter">
+            <div class="reception-surface">
+              <div class="reception-copy">
+                <span class="brass-tag">Guestbook</span>
+                <h3>Share a review or request an app</h3>
+                <p>Read what visitors think before downloading, or leave feedback on our community board.</p>
+              </div>
+              <div class="reception-actions">
+                <button type="button" class="btn-brass" id="open-general-reviews-btn">
+                  Open Guestbook
+                </button>
+                <a
+                  href="https://github.com/surajali1996/custom-ai-apps/discussions"
+                  class="btn-outline"
+                  id="discussions-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Discussions
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="shop-footer">
+        <div class="interior-container footer-row">
+          <span id="footer-copy">© 2026 AI Custom App</span>
+          <div class="footer-links">
+            <a
+              href="https://github.com/surajali1996/custom-ai-apps"
+              id="footer-repo-link"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <button type="button" class="footer-link" id="owner-tools-btn">
+              Owner Tools
+            </button>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <!-- SCENE 3: CATEGORY COUNTER & OPEN LEDGER NOTEBOOK (খাতা) -->
+    <section class="scene scene-category" id="scene-category" aria-label="Category Counter" hidden>
+      <header class="interior-topbar">
+        <div class="topbar-inner">
+          <button type="button" class="nav-btn" id="back-to-shelves-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 18 9 12l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>All Shelves</span>
+          </button>
+
+          <button type="button" class="topbar-brand" id="category-home-btn">
+            AI Custom App
+          </button>
+
+          <div class="topbar-right">
+            <label for="cat-lang-select" class="sr-only">Language</label>
+            <select id="cat-lang-select" class="lang-select" title="App description language">
+              <option value="en">EN</option>
+              <option value="bn">বাংলা</option>
+              <option value="hi">हिन्दी</option>
+              <option value="ta">தமிழ்</option>
+            </select>
+          </div>
+        </div>
+      </header>
+
+      <main class="counter-room">
+        <div class="interior-container">
+          <!-- Hanging Brass Department Signboard -->
+          <div class="dept-sign-wrap">
+            <div class="dept-chains" aria-hidden="true"><span></span><span></span></div>
+            <div class="dept-signboard">
+              <h2 id="dept-sign-title">Social Media</h2>
+              <p id="dept-sign-sub">Community &amp; chat</p>
             </div>
           </div>
 
-          <div class="app-grid" id="app-grid" aria-live="polite"></div>
-        </div>
-      </section>
+          <!-- Open Hardcover Ledger Notebook (খাতা) on Wooden Counter -->
+          <div class="ledger-desk">
+            <div class="ledger-book" id="ledger-book">
+              <div class="bookmark-ribbon" aria-hidden="true"></div>
 
-      <section class="guide-section" aria-label="How publishing works">
-        <div class="container">
-          <div class="guide-grid">
-            <article class="guide-card">
-              <div class="guide-step">01 / UPLOAD</div>
-              <h3>Store APKs on Google Drive</h3>
-              <p>
-                Keep your apps in Google Drive with <strong>Anyone with the link → Viewer</strong>, or use GitHub Releases for zero scan prompts.
-              </p>
-            </article>
-            <article class="guide-card">
-              <div class="guide-step">02 / CATEGORIZE</div>
-              <h3>Assign a category</h3>
-              <p>
-                Open <strong>Add Link</strong> to convert a Drive link into a direct download URL and pick a category such as <code>Education</code> or <code>AI Tools</code>.
-              </p>
-            </article>
-            <article class="guide-card">
-              <div class="guide-step">03 / PUBLISH</div>
-              <h3>Paste into <code>apps.json</code></h3>
-              <p>
-                Commit the generated entry to <code>apps.json</code> in your public repo and visitors will see it instantly under the right category.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
+              <!-- Left Page: Catalog Index List -->
+              <div class="ledger-page page-left">
+                <div class="page-header">
+                  <span class="page-stamp" id="page-index-label">Counter Ledger</span>
+                  <span class="page-number" id="page-count-label">01</span>
+                </div>
+                <h3 class="page-heading" id="ledger-list-heading">Available Entries</h3>
+                <ul class="ledger-list" id="ledger-list"></ul>
+              </div>
 
-      <section class="community-section" id="reviews" aria-label="Community reviews and comments">
-        <div class="container">
-          <div class="community-card">
-            <div class="community-copy">
-              <h2>Community Reviews &amp; Comments</h2>
-              <p>
-                Tried one of these apps? Open any app's <strong>Reviews</strong> button to leave reactions and honest comments so others know how useful it is before downloading.
-              </p>
+              <div class="ledger-spine" aria-hidden="true"></div>
+
+              <!-- Right Page: Selected App Specification Sheet -->
+              <div class="ledger-page page-right" id="ledger-detail-page"></div>
             </div>
-            <div class="community-actions">
-              <button type="button" class="btn btn-primary btn-sm" id="open-general-reviews-btn">
-                Leave Site Feedback
-              </button>
+          </div>
+
+          <!-- Embedded Reviews / Guestbook Slip below the Notebook -->
+          <div class="guestbook-slip" id="category-reviews-slip" hidden>
+            <div class="slip-head">
+              <div>
+                <h3 id="slip-reviews-heading">Reviews &amp; Comments</h3>
+                <p id="slip-reviews-hint">Share how useful this app is before others download it.</p>
+              </div>
               <a
                 href="https://github.com/surajali1996/custom-ai-apps/discussions"
-                class="btn btn-secondary btn-sm"
-                id="discussions-link"
+                id="slip-discussions-link"
+                class="slip-link"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                All Discussions
+                Open on GitHub
               </a>
             </div>
+            <div class="giscus-mount" id="category-giscus-mount"></div>
           </div>
         </div>
-      </section>
-    </main>
+      </main>
+    </section>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <span id="footer-copy">© 2026 My Custom AI App</span>
-        <div class="footer-links">
-          <button type="button" class="footer-link" id="footer-tool-btn">
-            Drive Link Converter
-          </button>
-          <a
-            href="https://github.com/surajali1996/custom-ai-apps/edit/main/apps.json"
-            class="footer-link"
-            id="footer-edit-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Edit apps.json
-          </a>
-          <a
-            href="https://github.com/surajali1996/custom-ai-apps"
-            class="footer-link"
-            id="footer-repo-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Source
-          </a>
-        </div>
-      </div>
-    </footer>
-
-    <!-- App Details Modal -->
-    <dialog class="modal" id="detail-modal" aria-labelledby="detail-title">
+    <!-- Guestbook Modal (Site-wide Reviews) -->
+    <dialog class="modal" id="guestbook-modal" aria-labelledby="guestbook-modal-title">
       <div class="modal-panel">
         <div class="modal-header">
           <div>
-            <h2 class="modal-title" id="detail-title">App Details</h2>
-            <p class="modal-subtitle" id="detail-subtitle"></p>
+            <h2 class="modal-title" id="guestbook-modal-title">Shop Guestbook</h2>
+            <p class="modal-subtitle">Leave reviews, questions, or requests for upcoming apps.</p>
           </div>
-          <button
-            type="button"
-            class="btn btn-ghost btn-icon btn-sm"
-            data-close-modal="detail-modal"
-            aria-label="Close details"
-          >
+          <button type="button" class="modal-close" data-close-modal="guestbook-modal" aria-label="Close guestbook">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path
-                d="M18 6 6 18M6 6l12 12"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-              />
+              <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
             </svg>
           </button>
         </div>
-        <div class="modal-body" id="detail-body"></div>
-        <div class="modal-footer" id="detail-footer"></div>
+        <div class="modal-body">
+          <div class="giscus-mount" id="guestbook-giscus-mount"></div>
+        </div>
       </div>
     </dialog>
 
-    <!-- Google Drive Link & JSON Generator Modal -->
-    <dialog class="modal" id="tool-modal" aria-labelledby="tool-title">
+    <!-- Quiet Owner Tools Modal (Drive Link Converter & apps.json generator) -->
+    <dialog class="modal" id="owner-modal" aria-labelledby="owner-modal-title">
       <div class="modal-panel">
         <div class="modal-header">
           <div>
-            <h2 class="modal-title" id="tool-title">Add App &amp; Drive Link Tool</h2>
-            <p class="modal-subtitle">
-              Convert a Google Drive share link into a direct download URL and copy the entry for <code>apps.json</code>.
-            </p>
+            <h2 class="modal-title" id="owner-modal-title">Owner Tools — Add App Entry</h2>
+            <p class="modal-subtitle">Convert a Google Drive share link to a direct URL and copy the JSON for <code>apps.json</code>.</p>
           </div>
-          <button
-            type="button"
-            class="btn btn-ghost btn-icon btn-sm"
-            data-close-modal="tool-modal"
-            aria-label="Close tool"
-          >
+          <button type="button" class="modal-close" data-close-modal="owner-modal" aria-label="Close owner tools">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path
-                d="M18 6 6 18M6 6l12 12"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-              />
+              <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
             </svg>
           </button>
         </div>
@@ -382,92 +348,41 @@
           <div class="form-grid">
             <div class="form-field is-full">
               <label for="tool-drive-url">Google Drive share link or direct HTTPS URL</label>
-              <input
-                type="url"
-                id="tool-drive-url"
-                class="form-input"
-                placeholder="https://drive.google.com/file/d/FILE_ID/view?usp=sharing"
-              />
-              <span class="form-hint">
-                Set your Drive file permission to <strong>Anyone with the link → Viewer</strong>.
-              </span>
+              <input type="url" id="tool-drive-url" class="form-input" placeholder="https://drive.google.com/file/d/FILE_ID/view?usp=sharing" />
               <div class="converter-output" id="tool-converted-url" hidden></div>
             </div>
-
             <div class="form-field">
               <label for="tool-name">App name</label>
-              <input type="text" id="tool-name" class="form-input" placeholder="Smart Study Helper" />
+              <input type="text" id="tool-name" class="form-input" placeholder="My Game" />
             </div>
-
             <div class="form-field">
               <label for="tool-version">Version</label>
               <input type="text" id="tool-version" class="form-input" placeholder="1.0.0" />
             </div>
-
             <div class="form-field">
-              <label for="tool-category">Category</label>
-              <select id="tool-category" class="form-select">
-                <option value="Social Media">Social Media</option>
-                <option value="Education">Education</option>
-                <option value="Games">Games</option>
-                <option value="AI Tools">AI Tools</option>
-                <option value="Trading">Trading</option>
-                <option value="Productivity">Productivity</option>
-                <option value="Utilities">Utilities</option>
-              </select>
+              <label for="tool-category">Shelf / Category</label>
+              <select id="tool-category" class="form-input"></select>
             </div>
-
             <div class="form-field">
               <label for="tool-size">File size</label>
               <input type="text" id="tool-size" class="form-input" placeholder="4.2 MB" />
             </div>
-
             <div class="form-field is-full">
               <label for="tool-summary">Description (English)</label>
-              <textarea
-                id="tool-summary"
-                class="form-textarea"
-                placeholder="Explain what this app does and its main features."
-              ></textarea>
+              <textarea id="tool-summary" class="form-textarea" placeholder="What does this app do?"></textarea>
             </div>
-
             <div class="form-field">
-              <label for="tool-desc-bn">বাংলা বিবরণ (optional)</label>
-              <textarea
-                id="tool-desc-bn"
-                class="form-textarea"
-                placeholder="অ্যাপটি কী কাজ করে বাংলায় লিখুন..."
-              ></textarea>
+              <label for="tool-desc-bn">বাংলা বিবরণ</label>
+              <textarea id="tool-desc-bn" class="form-textarea" placeholder="বাংলায় বিবরণ..."></textarea>
             </div>
-
             <div class="form-field">
-              <label for="tool-desc-hi">हिन्दी विवरण (optional)</label>
-              <textarea
-                id="tool-desc-hi"
-                class="form-textarea"
-                placeholder="ऐप क्या काम करता है हिंदी में लिखें..."
-              ></textarea>
+              <label for="tool-desc-hi">हिन्दी विवरण</label>
+              <textarea id="tool-desc-hi" class="form-textarea" placeholder="हिंदी में विवरण..."></textarea>
             </div>
-
             <div class="form-field is-full">
-              <label for="tool-desc-ta">தமிழ் விளக்கம் (optional)</label>
-              <textarea
-                id="tool-desc-ta"
-                class="form-textarea"
-                placeholder="இந்த செயலி என்ன செய்கிறது என்பதைத் தமிழில் எழுதவும்..."
-              ></textarea>
+              <label for="tool-desc-ta">தமிழ் விளக்கம்</label>
+              <textarea id="tool-desc-ta" class="form-textarea" placeholder="தமிழில் விளக்கம்..."></textarea>
             </div>
-
-            <div class="form-field is-full">
-              <label for="tool-sha256">SHA-256 checksum (optional)</label>
-              <input
-                type="text"
-                id="tool-sha256"
-                class="form-input"
-                placeholder="64-character hex checksum"
-              />
-            </div>
-
             <div class="form-field is-full">
               <label>Generated <code>apps.json</code> entry</label>
               <pre class="code-block" id="tool-json-output"></pre>
@@ -478,16 +393,14 @@
         <div class="modal-footer">
           <a
             href="https://github.com/surajali1996/custom-ai-apps/edit/main/apps.json"
-            class="btn btn-secondary btn-sm"
+            class="btn-outline"
             id="tool-edit-github-link"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Open apps.json on GitHub
+            Edit apps.json
           </a>
-          <button type="button" class="btn btn-primary btn-sm" id="tool-copy-json-btn">
-            Copy JSON Entry
-          </button>
+          <button type="button" class="btn-brass" id="tool-copy-json-btn">Copy JSON Entry</button>
         </div>
       </div>
     </dialog>
